@@ -1,0 +1,55 @@
+{
+  "project": "jichangw.blog",
+  "domain": "https://jichangw.blog",
+  "domainSource": "data/site-config.json",
+  "stage": "local-pass",
+  "nextMilestone": "awaiting-release-switch-and-deployment",
+  "updatedAt": "2026-12-07T12:42:17.889Z",
+  "localChecks": {
+    "A_contentDepth": {
+      "status": "PASS",
+      "pillarsPassed": "7/7",
+      "secondaryPassed": "41/41",
+      "tertiaryPassed": "42/42",
+      "blockedEvidenceReviews": 15
+    },
+    "B_technicalSeo": {
+      "status": "PASS",
+      "faqQuestionsChecked": 127,
+      "faqHiddenMismatchCount": 0,
+      "schemaAuthorMissingCount": 0,
+      "breadcrumbRawSlugCount": 0,
+      "forbiddenLeakCount": 0,
+      "sitemapUrlCount": 181,
+      "robotsMode": "staging_disallow"
+    },
+    "C_internalLinksAndAssets": {
+      "status": "PASS",
+      "brokenInternalCount": 0,
+      "unreachableCount": 0,
+      "orphanCount": 0,
+      "maxClickDepth": 2,
+      "affiliateMissingRelCount": 0,
+      "missingImgAssetCount": 0,
+      "missingAltCount": 0
+    },
+    "D_deploymentAndPlatforms": {
+      "status": "blocked_awaiting_deployment",
+      "headersFileInDist": true,
+      "custom404InDist": true,
+      "seoVerification": {
+        "google": "unconfigured",
+        "bing": "unconfigured",
+        "baidu": "unconfigured",
+        "shenma": "unconfigured"
+      },
+      "onlineVerification": "not-run (awaiting production deploy)"
+    }
+  },
+  "pendingManualActions": [
+    "Switch data/site-config.json indexable=true (or run SITE_INDEXABLE=true npm run build) when ready to launch publicly",
+    "Deploy docs/.vitepress/dist to production host (e.g. Cloudflare Pages) and configure apex/www + trailing-slash 301 rules",
+    "Verify live HTTPS status headers for /, /robots.txt, /sitemap.xml, /rss.xml, /404-test",
+    "Add Search Console / Bing / Baidu / Shenma verification tokens if using meta verification and submit sitemap.xml"
+  ]
+}

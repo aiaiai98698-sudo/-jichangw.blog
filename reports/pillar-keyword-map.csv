@@ -1,0 +1,8 @@
+keyword,priority,intent,core_entities,target_url,decision_stage,conversion_path
+机场推荐,P0,商业调研/综合选型,光速云|暮光加速|飞猫云|微风网络,/recommend/,比较阶段,/recommend/ -> /reviews/guangsuyun/ -> CTA
+机场价格,P0,交易比较/成本核算,月付|年付|不限时流量包|每GB单价,/pricing/,预算决策,/pricing/ -> /tools/#unit-cost -> 套餐页
+机场排行榜,P0,客观对比/参数排行,商业榜|月付榜|年付榜|单位成本榜|证据榜,/ranking/,筛选阶段,/ranking/ -> /reviews/ -> /compare/
+机场评测,P0,品牌调研/证据核查,33家品牌|2026-08-11截图|2026-08-19解锁图,/reviews/,评估阶段,/reviews/ -> /reviews/guangsuyun/ -> /brands/
+AI机场/流媒体机场,P0,场景匹配/风控评估,ChatGPT|Claude|Gemini|Netflix|TikTok|OpenWrt,/scenarios/,场景选型,/scenarios/ -> /lab/guangsuyun/ -> /recommend/
+机场客户端,P0,软件选型/安装安全,Clash Verge Rev|v2rayN|Shadowrocket|FlClash|sing-box,/clients/,配置阶段,/clients/ -> /tools/#compat -> /recommend/clash/
+网络技术/机场教程,P1,科普学习/系统排障,IEPL|IPLC|BGP|VLESS|TUN模式|Fake-IP,/academy/,认知与排障,/academy/ -> /tools/#fault -> /recommend/

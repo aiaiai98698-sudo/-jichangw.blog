@@ -1,0 +1,57 @@
+[
+  {
+    "id": "risk-kuaili-link-format",
+    "brandSlug": "kuaili",
+    "brandName": "快狸",
+    "severity": "low",
+    "category": "data_conflict",
+    "title": "快狸原始新增资料链接前缀重复与年付重置周期缺失",
+    "detail": "原始文本中曾出现 https://https:// 重复前缀（已规范化保留推广码 AiqyM8oG）；年付 120 元 30GB 档未注明流量重置周期。",
+    "date": "2026-12-07",
+    "dataStatus": "verified"
+  },
+  {
+    "id": "risk-yuzhouyun-historical",
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "severity": "medium",
+    "category": "historical_archive",
+    "title": "宇宙云 为 2026-08-09 历史存档资料，当前运营状态未核实",
+    "detail": "原资料明确标记为 historical，历史推广链接、套餐价格与服务状态不得默认当前有效。",
+    "date": "2026-08-09",
+    "dataStatus": "historical"
+  },
+  {
+    "id": "risk-lingdongyun-historical",
+    "brandSlug": "lingdongyun",
+    "brandName": "灵动云",
+    "severity": "medium",
+    "category": "historical_archive",
+    "title": "灵动云 为 2026-08-09 历史存档资料，当前运营状态未核实",
+    "detail": "原资料明确标记为 historical，历史推广链接、套餐价格与服务状态不得默认当前有效。",
+    "date": "2026-08-09",
+    "dataStatus": "historical"
+  },
+  {
+    "id": "risk-langwang-historical",
+    "brandSlug": "langwang",
+    "brandName": "浪网",
+    "severity": "medium",
+    "category": "historical_archive",
+    "title": "浪网 为 2026-08-09 历史存档资料，当前运营状态未核实",
+    "detail": "原资料明确标记为 historical，历史推广链接、套餐价格与服务状态不得默认当前有效。",
+    "date": "2026-08-09",
+    "dataStatus": "historical"
+  },
+  {
+    "id": "risk-edge-node-historical",
+    "brandSlug": "edge-node",
+    "brandName": "边缘节点",
+    "severity": "medium",
+    "category": "historical_archive",
+    "title": "边缘节点 为 2026-08-09 历史存档资料，当前运营状态未核实",
+    "detail": "原资料明确标记为 historical，历史推广链接、套餐价格与服务状态不得默认当前有效。",
+    "date": "2026-08-09",
+    "dataStatus": "historical"
+  }
+]

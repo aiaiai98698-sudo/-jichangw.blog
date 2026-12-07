@@ -1,0 +1,62 @@
+{
+  "site": {
+    "id": "jichangw",
+    "name": "机场王 JichangW",
+    "domain": "https://jichangw.blog",
+    "primaryPromoteBrand": "guangsuyun"
+  },
+  "relations": [
+    {
+      "from": "brand:guangsuyun",
+      "type": "USES_ROUTE",
+      "to": "route:iepl"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "USES_ROUTE",
+      "to": "route:iplc"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "SUPPORTS_PROTOCOL",
+      "to": "protocol:vless"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "SUPPORTS_PROTOCOL",
+      "to": "protocol:shadowsocks"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "COMPATIBLE_WITH",
+      "to": "client:clash-verge-rev"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "COMPATIBLE_WITH",
+      "to": "client:shadowrocket"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "COMPARED_WITH",
+      "to": "brand:twilight"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "COMPARED_WITH",
+      "to": "brand:flycat"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "HAS_EVIDENCE",
+      "to": "evidence:gsy-2026-08-19"
+    },
+    {
+      "from": "brand:guangsuyun",
+      "type": "HAS_EVIDENCE",
+      "to": "evidence:speedtest-2026-08-11"
+    }
+  ],
+  "brandCount": 33,
+  "clientCount": 24
+}

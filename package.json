@@ -1,0 +1,34 @@
+{
+  "name": "jichangw-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场王 JichangW 原创科技评测媒体与消费决策平台 (jichangw.blog)",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/postbuild.mjs",
+    "preview": "vitepress preview docs --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "audit:data": "node scripts/audit-site.mjs --only=data",
+    "audit:content": "node scripts/audit-site.mjs --only=content",
+    "audit:seo": "node scripts/audit-site.mjs --only=seo",
+    "audit:links": "node scripts/audit-site.mjs --only=links",
+    "audit:pillar": "node scripts/audit-pillar-content.mjs",
+    "audit:secondary": "node scripts/audit-secondary-content.mjs",
+    "audit:tertiary": "node scripts/audit-third-level-content.mjs",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "verify": "npm run typecheck && npm run test && node scripts/audit-site.mjs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "node-html-parser": "^9.0.14",
+    "pagefind": "^1.3.0",
+    "typescript": "^5.7.2",
+    "vitepress": "^1.6.3",
+    "vitest": "^2.1.8"
+  }
+}

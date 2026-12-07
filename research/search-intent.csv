@@ -1,0 +1,131 @@
+﻿keyword,primary_intent,decision_stage,content_type,target_url
+机场推荐,商业调研,比较阶段,支柱指南页,/recommend/
+机场排行榜,商业调研,比较阶段,多维榜单总控,/ranking/
+机场评测,信息+商业,评估阶段,评测索引页,/reviews/
+机场价格,交易比较,预算决策,价格研究支柱,/pricing/
+年付机场,交易比较,预算决策,专题价格页,/pricing/annual/
+月付机场,交易比较,预算决策,专题价格页,/pricing/monthly/
+不限时机场,交易比较,预算决策,专题价格页,/pricing/one-time/
+高性价比机场,商业调研,比较阶段,二级专题页,/recommend/value/
+稳定机场,商业调研,比较阶段,二级专题页,/recommend/stable/
+老牌机场,商业调研,信任评估,二级专题页,/recommend/established/
+IEPL专线机场,信息+商业,技术选型,二级专题页,/recommend/iepl/
+Clash兼容机场,信息+商业,工具匹配,二级专题页,/recommend/clash/
+新手机场推荐,新手引导,认知阶段,二级专题页,/recommend/beginner/
+大流量机场,商业调研,重度需求,二级专题页,/recommend/large-traffic/
+多设备机场,商业调研,家庭/办公,二级专题页,/recommend/multi-device/
+免费机场研究,信息科普,避坑阶段,风险研究专题,/recommend/free-research/
+机场与VPN区别,信息科普,认知阶段,对比研究专题,/recommend/vpn-vs-airport/
+AI办公机场,场景需求,选型阶段,场景支柱页,/scenarios/ai-office/
+ChatGPT机场,场景需求,选型阶段,二级场景页,/scenarios/chatgpt/
+Claude机场,场景需求,选型阶段,二级场景页,/scenarios/claude/
+Gemini机场,场景需求,选型阶段,二级场景页,/scenarios/gemini/
+流媒体机场,场景需求,娱乐需求,二级场景页,/scenarios/netflix/
+TikTok网络机场,场景需求,跨境运营,二级场景页,/scenarios/tiktok/
+机场客户端下载,导航+信息,安装阶段,客户端总库,/clients/
+机场使用教程,操作指导,上手阶段,技术知识页,/academy/airport-subscription-basics/
+机场跑路预警,风险查询,避坑阶段,风险情报中心,/intel/
+光速云评测,品牌调研,深度评估,万字旗舰深评,/reviews/guangsuyun/
+光速云套餐价格,交易调研,下单决策,完整套餐研究,/pricing/guangsuyun/
+光速云 vs 暮光加速,商业比较,最终决策,横向对比页,/compare/guangsuyun-vs-twilight/
+光速云 vs 飞猫云,商业比较,最终决策,横向对比页,/compare/guangsuyun-vs-flycat/
+光速云评测,品牌调研,评估阶段,品牌深度评测,/reviews/guangsuyun/
+光速云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/guangsuyun/
+暮光加速评测,品牌调研,评估阶段,品牌深度评测,/reviews/twilight/
+暮光加速套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/twilight/
+飞猫云评测,品牌调研,评估阶段,品牌深度评测,/reviews/flycat/
+飞猫云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/flycat/
+微风网络评测,品牌调研,评估阶段,品牌深度评测,/reviews/breezenet/
+微风网络套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/breezenet/
+大佬云评测,品牌调研,评估阶段,品牌深度评测,/reviews/dalaoyun/
+大佬云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/dalaoyun/
+星岛梦评测,品牌调研,评估阶段,品牌深度评测,/reviews/xingdaomeng/
+星岛梦套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/xingdaomeng/
+速界评测,品牌调研,评估阶段,品牌深度评测,/reviews/sujie/
+速界套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/sujie/
+隐形人评测,品牌调研,评估阶段,品牌深度评测,/reviews/yinxingren/
+隐形人套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/yinxingren/
+U1S1评测,品牌调研,评估阶段,品牌深度评测,/reviews/u1s1/
+U1S1套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/u1s1/
+唯兔云评测,品牌调研,评估阶段,品牌深度评测,/reviews/weituyun/
+唯兔云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/weituyun/
+小明 Cloud评测,品牌调研,评估阶段,品牌深度评测,/reviews/xiaoming-cloud/
+小明 Cloud套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/xiaoming-cloud/
+二猫云评测,品牌调研,评估阶段,品牌深度评测,/reviews/ermaoyun/
+二猫云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/ermaoyun/
+快狸评测,品牌调研,评估阶段,品牌深度评测,/reviews/kuaili/
+快狸套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/kuaili/
+无忧链接评测,品牌调研,评估阶段,品牌深度评测,/reviews/wuyou/
+无忧链接套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/wuyou/
+Firefly评测,品牌调研,评估阶段,品牌深度评测,/reviews/firefly/
+Firefly套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/firefly/
+宇宙云评测,品牌调研,评估阶段,品牌深度评测,/reviews/yuzhouyun/
+宇宙云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/yuzhouyun/
+灵猫网络评测,品牌调研,评估阶段,品牌深度评测,/reviews/lingmao/
+灵猫网络套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/lingmao/
+极连云评测,品牌调研,评估阶段,品牌深度评测,/reviews/jilianyun/
+极连云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/jilianyun/
+光年梯评测,品牌调研,评估阶段,品牌深度评测,/reviews/guangnianti/
+光年梯套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/guangnianti/
+一翻云评测,品牌调研,评估阶段,品牌深度评测,/reviews/yifanyun/
+一翻云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/yifanyun/
+SOGO云评测,品牌调研,评估阶段,品牌深度评测,/reviews/sogoyun/
+SOGO云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/sogoyun/
+可信云评测,品牌调研,评估阶段,品牌深度评测,/reviews/kexinyun/
+可信云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/kexinyun/
+闪跃评测,品牌调研,评估阶段,品牌深度评测,/reviews/shanyue/
+闪跃套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/shanyue/
+全球云评测,品牌调研,评估阶段,品牌深度评测,/reviews/quanqiuyun/
+全球云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/quanqiuyun/
+闪电鼠评测,品牌调研,评估阶段,品牌深度评测,/reviews/shandianshu/
+闪电鼠套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/shandianshu/
+云界线评测,品牌调研,评估阶段,品牌深度评测,/reviews/yunjiexian/
+云界线套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/yunjiexian/
+榴莲云评测,品牌调研,评估阶段,品牌深度评测,/reviews/liulianyun/
+榴莲云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/liulianyun/
+神行加速评测,品牌调研,评估阶段,品牌深度评测,/reviews/shenxing/
+神行加速套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/shenxing/
+环球梯评测,品牌调研,评估阶段,品牌深度评测,/reviews/huanqiuti/
+环球梯套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/huanqiuti/
+梯子云评测,品牌调研,评估阶段,品牌深度评测,/reviews/tiziyun/
+梯子云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/tiziyun/
+灵动云评测,品牌调研,评估阶段,品牌深度评测,/reviews/lingdongyun/
+灵动云套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/lingdongyun/
+浪网评测,品牌调研,评估阶段,品牌深度评测,/reviews/langwang/
+浪网套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/langwang/
+边缘节点评测,品牌调研,评估阶段,品牌深度评测,/reviews/edge-node/
+边缘节点套餐档案,参数查询,核对阶段,结构化品牌档案,/brands/edge-node/
+Clash Verge Rev下载与教程,软件查询,配置阶段,客户端独立百科,/clients/clash-verge-rev/
+v2rayN下载与教程,软件查询,配置阶段,客户端独立百科,/clients/v2rayn/
+v2rayNG下载与教程,软件查询,配置阶段,客户端独立百科,/clients/v2rayng/
+FlClash下载与教程,软件查询,配置阶段,客户端独立百科,/clients/flclash/
+Clash Nyanpasu下载与教程,软件查询,配置阶段,客户端独立百科,/clients/clash-nyanpasu/
+Clash Meta for Android下载与教程,软件查询,配置阶段,客户端独立百科,/clients/clash-meta-for-android/
+Mihomo Party下载与教程,软件查询,配置阶段,客户端独立百科,/clients/mihomo-party/
+Clash Mi下载与教程,软件查询,配置阶段,客户端独立百科,/clients/clash-mi/
+Shadowrocket下载与教程,软件查询,配置阶段,客户端独立百科,/clients/shadowrocket/
+Stash下载与教程,软件查询,配置阶段,客户端独立百科,/clients/stash/
+Quantumult X下载与教程,软件查询,配置阶段,客户端独立百科,/clients/quantumult-x/
+Surge 5 / Surge Mac下载与教程,软件查询,配置阶段,客户端独立百科,/clients/surge/
+sing-box (SFA / SFI / SFM / Desktop)下载与教程,软件查询,配置阶段,客户端独立百科,/clients/sing-box/
+Hiddify下载与教程,软件查询,配置阶段,客户端独立百科,/clients/hiddify/
+Karing下载与教程,软件查询,配置阶段,客户端独立百科,/clients/karing/
+NekoBox for Android下载与教程,软件查询,配置阶段,客户端独立百科,/clients/nekobox/
+Streisand下载与教程,软件查询,配置阶段,客户端独立百科,/clients/streisand/
+Potatso下载与教程,软件查询,配置阶段,客户端独立百科,/clients/potatso/
+OneClick下载与教程,软件查询,配置阶段,客户端独立百科,/clients/oneclick/
+v2rayA下载与教程,软件查询,配置阶段,客户端独立百科,/clients/v2raya/
+OpenClash下载与教程,软件查询,配置阶段,客户端独立百科,/clients/openclash/
+PassWall2下载与教程,软件查询,配置阶段,客户端独立百科,/clients/passwall2/
+Nikki下载与教程,软件查询,配置阶段,客户端独立百科,/clients/nikki/
+HomeProxy下载与教程,软件查询,配置阶段,客户端独立百科,/clients/homeproxy/
+IEPL与IPLC区别,知识科普,认知阶段,技术百科,/academy/iepl-vs-iplc/
+BGP中转与直连区别,知识科普,认知阶段,技术百科,/academy/bgp-transit-vs-direct/
+机场流量倍率是什么意思,知识科普,消费决策,技术百科,/academy/traffic-multiplier/
+月重置流量与一次性流量区别,消费科普,消费决策,消费指南,/academy/monthly-reset-vs-onetime/
+系统代理与TUN模式区别,技术教程,配置阶段,技术百科,/academy/system-proxy-vs-tun/
+节点超时与订阅失败排查,故障排查,售后排障,故障诊断文章,/academy/troubleshooting-timeout/
+原生IP与共享IP区别,知识科普,场景选型,技术百科,/academy/native-ip-vs-shared-ip/
+网络延迟抖动与丢包率,性能指标,评测理解,技术百科,/academy/latency-jitter-packet-loss/
+机场DNS配置与防泄露,技术教程,进阶配置,技术百科,/academy/dns-configuration/
+代理协议VLESS/Trojan/SS/Hysteria2对比,技术百科,原理理解,协议百科,/academy/protocols-guide/

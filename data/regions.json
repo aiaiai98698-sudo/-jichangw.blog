@@ -1,0 +1,37 @@
+[
+  {
+    "code": "HK",
+    "name": "香港",
+    "typicalRole": "低延迟主力（华南/全网日常访问与港台流媒体）"
+  },
+  {
+    "code": "TW",
+    "name": "台湾",
+    "typicalRole": "中文内容、动画疯及部分流媒体备用区域"
+  },
+  {
+    "code": "JP",
+    "name": "日本",
+    "typicalRole": "亚太 AI 工具接入、Abema/DMM 及游戏低延迟常用区域"
+  },
+  {
+    "code": "SG",
+    "name": "新加坡",
+    "typicalRole": "东南亚及 AI 服务（如部分节点解锁 Gemini/ChatGPT）重要中枢"
+  },
+  {
+    "code": "US",
+    "name": "美国",
+    "typicalRole": "北美 AI 工具、跨洋服务及全区流媒体原生接入"
+  },
+  {
+    "code": "MY",
+    "name": "马来西亚",
+    "typicalRole": "区域扩展与多地区落地补充"
+  },
+  {
+    "code": "EU",
+    "name": "英国 / 法国 / 德国 / 土耳其等",
+    "typicalRole": "欧洲与特定低价区流媒体/业务落地"
+  }
+]

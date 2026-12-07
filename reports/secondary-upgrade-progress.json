@@ -1,0 +1,703 @@
+{
+  "updatedAt": "2026-12-07T10:32:14.140Z",
+  "auditCommand": "node scripts/audit-secondary-content.mjs --report-only",
+  "summary": {
+    "totalApplicableHubs": 41,
+    "passedCount": 41,
+    "pendingCount": 0,
+    "exceptionCount": 27,
+    "remainingByPriority": {
+      "S": 0,
+      "A": 0,
+      "B": 0,
+      "C": 0
+    }
+  },
+  "nextResumeUrl": null,
+  "hubs": [
+    {
+      "url": "/recommend/value/",
+      "parentPillar": "/recommend/",
+      "name": "高性价比机场推荐",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 10013,
+      "effectiveHan": 10013,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/stable/",
+      "parentPillar": "/recommend/",
+      "name": "稳定机场与风险控制",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 141,
+      "effectiveHan": 10138,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/clash/",
+      "parentPillar": "/recommend/",
+      "name": "Clash 兼容机场推荐",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 124,
+      "effectiveHan": 10078,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/beginner/",
+      "parentPillar": "/recommend/",
+      "name": "新手机场入门选择",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 137,
+      "effectiveHan": 10201,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/established/",
+      "parentPillar": "/recommend/",
+      "name": "老牌机场档案研究",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 133,
+      "effectiveHan": 10253,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/iepl/",
+      "parentPillar": "/recommend/",
+      "name": "IEPL / IPLC 专线机场",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 138,
+      "effectiveHan": 10132,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/high-speed/",
+      "parentPillar": "/recommend/",
+      "name": "高速节点与大带宽",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 146,
+      "effectiveHan": 10056,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/large-traffic/",
+      "parentPillar": "/recommend/",
+      "name": "大流量与重度视频",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 99,
+      "effectiveHan": 10005,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/multi-device/",
+      "parentPillar": "/recommend/",
+      "name": "多设备与软路由家庭",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 122,
+      "effectiveHan": 10034,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/backup/",
+      "parentPillar": "/recommend/",
+      "name": "备用机场与一次性包",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 119,
+      "effectiveHan": 10019,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/free-research/",
+      "parentPillar": "/recommend/",
+      "name": "免费与超低价机场研究",
+      "priority": "C",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 165,
+      "effectiveHan": 10751,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/recommend/vpn-vs-airport/",
+      "parentPillar": "/recommend/",
+      "name": "VPN 与机场怎么选",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 156,
+      "effectiveHan": 10107,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/ranking/monthly-price/",
+      "parentPillar": "/ranking/",
+      "name": "月付入门门槛客观榜",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 68,
+      "effectiveHan": 10140,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/ranking/annual-price/",
+      "parentPillar": "/ranking/",
+      "name": "年付实付门槛客观榜",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 75,
+      "effectiveHan": 10104,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/ranking/unit-cost/",
+      "parentPillar": "/ranking/",
+      "name": "每GB单位成本客观榜",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 70,
+      "effectiveHan": 10089,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/ranking/large-traffic/",
+      "parentPillar": "/ranking/",
+      "name": "大流量套餐客观榜",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 55,
+      "effectiveHan": 10022,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/ranking/one-time/",
+      "parentPillar": "/ranking/",
+      "name": "不限时一次性包客观榜",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 63,
+      "effectiveHan": 10057,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/ranking/client-compat/",
+      "parentPillar": "/ranking/",
+      "name": "客户端兼容性核实榜",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 60,
+      "effectiveHan": 10395,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/ranking/evidence-coverage/",
+      "parentPillar": "/ranking/",
+      "name": "数据与证据完整度榜",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 60,
+      "effectiveHan": 10041,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/pricing/monthly/",
+      "parentPillar": "/pricing/",
+      "name": "月付套餐专题",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 58,
+      "effectiveHan": 10093,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/pricing/annual/",
+      "parentPillar": "/pricing/",
+      "name": "年付套餐专题",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 48,
+      "effectiveHan": 10826,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/pricing/one-time/",
+      "parentPillar": "/pricing/",
+      "name": "不限时一次性流量包专题",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 53,
+      "effectiveHan": 10417,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/pricing/low-budget/",
+      "parentPillar": "/pricing/",
+      "name": "20-30元低预算专题",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 44,
+      "effectiveHan": 10059,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/pricing/large-traffic/",
+      "parentPillar": "/pricing/",
+      "name": "500GB+大流量套餐研究",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 35,
+      "effectiveHan": 10127,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/pricing/coupons/",
+      "parentPillar": "/pricing/",
+      "name": "优惠码与折扣排除台账",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 62,
+      "effectiveHan": 10044,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/ai-office/",
+      "parentPillar": "/scenarios/",
+      "name": "AI办公网络选型专题",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 188,
+      "effectiveHan": 10043,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/chatgpt/",
+      "parentPillar": "/scenarios/",
+      "name": "ChatGPT / OpenAI 节点适配",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 183,
+      "effectiveHan": 10063,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/claude/",
+      "parentPillar": "/scenarios/",
+      "name": "Claude 与编程网络",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 185,
+      "effectiveHan": 10180,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/gemini/",
+      "parentPillar": "/scenarios/",
+      "name": "Google Gemini 解锁分化研究",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 190,
+      "effectiveHan": 10012,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/netflix/",
+      "parentPillar": "/scenarios/",
+      "name": "Netflix 与流媒体解锁",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 195,
+      "effectiveHan": 10059,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/youtube/",
+      "parentPillar": "/scenarios/",
+      "name": "YouTube 4K 与送中排查",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 183,
+      "effectiveHan": 10018,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/disney-plus/",
+      "parentPillar": "/scenarios/",
+      "name": "Disney+ 区域差异研究",
+      "priority": "C",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 197,
+      "effectiveHan": 10412,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/tiktok/",
+      "parentPillar": "/scenarios/",
+      "name": "TikTok 跨区与直播边界",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 204,
+      "effectiveHan": 10070,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/multi-device/",
+      "parentPillar": "/scenarios/",
+      "name": "跨设备与家庭软路由方案",
+      "priority": "B",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 169,
+      "effectiveHan": 10048,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/scenarios/vpn-accelerator/",
+      "parentPillar": "/scenarios/",
+      "name": "商业VPN与游戏加速器边界",
+      "priority": "C",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 205,
+      "effectiveHan": 10172,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/clients/windows/",
+      "parentPillar": "/clients/",
+      "name": "Windows 代理客户端指南",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 85,
+      "effectiveHan": 10162,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/clients/macos/",
+      "parentPillar": "/clients/",
+      "name": "macOS 苹果电脑客户端指南",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 71,
+      "effectiveHan": 10179,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/clients/android/",
+      "parentPillar": "/clients/",
+      "name": "Android 安卓客户端指南",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 87,
+      "effectiveHan": 10074,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/clients/ios/",
+      "parentPillar": "/clients/",
+      "name": "iPhone / iPad 客户端指南",
+      "priority": "S",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 90,
+      "effectiveHan": 10101,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/clients/linux/",
+      "parentPillar": "/clients/",
+      "name": "Linux 桌面与主机客户端指南",
+      "priority": "C",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 88,
+      "effectiveHan": 10060,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    },
+    {
+      "url": "/clients/openwrt/",
+      "parentPillar": "/clients/",
+      "name": "OpenWrt 与软路由客户端指南",
+      "priority": "A",
+      "applicable": true,
+      "targetMinHan": 10000,
+      "baselineHan": 86,
+      "effectiveHan": 10272,
+      "remainingHan": 0,
+      "countMethod": "node-html-parser on [data-topic-content]",
+      "status": "已通过验收",
+      "nextAction": "已完成万字门槛与内容深度验收"
+    }
+  ],
+  "exceptions": [
+    {
+      "url": "/pricing/all/",
+      "reason": "纯全库 225 条套餐交互检索表（Pure Data Table），按实际交互检索用途建设"
+    },
+    {
+      "url": "/pricing/guangsuyun/",
+      "reason": "光速云品牌专属商业价格与套餐转化页（Conversion/Entity Page），非行业二级 Topic Hub"
+    },
+    {
+      "url": "/ranking/editorial/",
+      "reason": "14 家商业合作展示名单页（Editorial Showcase），按透明披露用途建设，严禁扩写冒充客观知识枢纽"
+    },
+    {
+      "url": "/clients/clash-verge-rev/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Clash Verge Rev），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/v2rayn/",
+      "reason": "单款客户端软件实体百科页（Entity Page: v2rayN），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/v2rayng/",
+      "reason": "单款客户端软件实体百科页（Entity Page: v2rayNG），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/flclash/",
+      "reason": "单款客户端软件实体百科页（Entity Page: FlClash），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/clash-nyanpasu/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Clash Nyanpasu），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/clash-meta-for-android/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Clash Meta for Android），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/mihomo-party/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Mihomo Party），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/clash-mi/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Clash Mi），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/shadowrocket/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Shadowrocket），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/stash/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Stash），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/quantumult-x/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Quantumult X），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/surge/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Surge 5 / Surge Mac），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/sing-box/",
+      "reason": "单款客户端软件实体百科页（Entity Page: sing-box (SFA / SFI / SFM / Desktop)），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/hiddify/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Hiddify），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/karing/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Karing），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/nekobox/",
+      "reason": "单款客户端软件实体百科页（Entity Page: NekoBox for Android），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/streisand/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Streisand），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/potatso/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Potatso），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/oneclick/",
+      "reason": "单款客户端软件实体百科页（Entity Page: OneClick），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/v2raya/",
+      "reason": "单款客户端软件实体百科页（Entity Page: v2rayA），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/openclash/",
+      "reason": "单款客户端软件实体百科页（Entity Page: OpenClash），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/passwall2/",
+      "reason": "单款客户端软件实体百科页（Entity Page: PassWall2），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/nikki/",
+      "reason": "单款客户端软件实体百科页（Entity Page: Nikki），按第 03/09.1 节实体资料定位建设"
+    },
+    {
+      "url": "/clients/homeproxy/",
+      "reason": "单款客户端软件实体百科页（Entity Page: HomeProxy），按第 03/09.1 节实体资料定位建设"
+    }
+  ]
+}

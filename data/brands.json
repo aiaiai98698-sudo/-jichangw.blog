@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "brand-guangsuyun",
+    "rawNumber": 1,
+    "name": "光速云",
+    "englishName": "Guangsuyun",
+    "slug": "guangsuyun",
+    "accentColor": "#AC884B",
+    "commercialRank": 1,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": true,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2020,
+    "foundedNote": "资料记载 2020 年运营",
+    "coupons": [
+      "AMM"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL",
+      "IPLC",
+      "企业级内网专线"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端",
+      "Clash",
+      "Shadowrocket"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 7,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": true,
+    "summary": "光速云是本站第一主推的综合型机场品牌。资料记载自2020年运营，提供自研客户端及 Clash、Shadowrocket 第三方订阅，适合重视客户端灵活性、套餐选择与多地区网络使用的用户。已记录七档套餐，轻量版99元/年、69GB/月，折合8.25元/月；极速版25元/月、168GB；另有147元247GB一次性流量套餐，以及大流量和定制套餐。品牌资料列有 IEPL、企业级内网专线及部分套餐 IPLC，部分套餐宣称不限设备、1倍流量、单节点最高2.5Gbps。AI 与流媒体覆盖以资料及具体节点为准，ChatGPT、Gemini 视节点而定。适合优先纳入综合机场、Clash兼容、性价比、AI办公及不限时套餐的商业推荐专题；商业主推不等于独立实测第一。 主推定位：老牌综合型 / Clash兼容 / 性价比 / 多周期及不限时流量 / AI与流媒体。 ---",
+    "missingFields": [
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-twilight",
+    "rawNumber": 2,
+    "name": "暮光加速",
+    "englishName": "Twilight",
+    "slug": "twilight",
+    "accentColor": "#3B5998",
+    "commercialRank": 2,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2023,
+    "foundedNote": "资料记载 2023 年运营",
+    "coupons": [
+      "muguang5555"
+    ],
+    "protocols": [],
+    "routes": [
+      "BGP"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 9,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "暮光加速以跨平台、多设备及 BGP 智能调度为资料定位。年付轻量版109元/年、70GB/月，折合约9.08元/月；月付20元/120GB起，并有多档一次性流量与定制套餐。适合关注付费周期、设备覆盖及日常办公的用户。优惠码资料为 muguang5555。 ---",
+    "missingFields": [
+      "明确协议列表",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-flycat",
+    "rawNumber": 3,
+    "name": "飞猫云",
+    "englishName": "Flycat",
+    "slug": "flycat",
+    "accentColor": "#D97706",
+    "commercialRank": 3,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2023,
+    "foundedNote": "资料记载 2023 年运营",
+    "coupons": [
+      "flycat888"
+    ],
+    "protocols": [],
+    "routes": [],
+    "clientsRecorded": [
+      "专属/自研客户端",
+      "Clash"
+    ],
+    "thirdPartySubSupport": "pending",
+    "planCount": 7,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "飞猫云主打专属客户端下载登录的便捷体验。学生版84元/年、50GB/月，折合7元/月；月付星耀版25元/150GB，并有大流量与一次性套餐。适合不希望自行配置订阅的新手及轻度用户。资料未明确当前第三方订阅政策，不自动归入 Clash 已确认兼容榜。 ---",
+    "missingFields": [
+      "明确协议列表",
+      "明确线路类型",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-breezenet",
+    "rawNumber": 4,
+    "name": "微风网络",
+    "englishName": "BreezeNet",
+    "slug": "breezenet",
+    "accentColor": "#0D9488",
+    "commercialRank": 4,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2023,
+    "foundedNote": "资料记载 2023 年运营",
+    "coupons": [
+      "flat888"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 6,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "微风网络以 IEPL、VLESS 及入门到重度流量选择为资料定位。详细套餐表记录清风137元/年、100GB/月，折合约11.42元/月；乘风27元/月、200GB，并有500GB、1200GB及一次性套餐。旧摘要的7元/月、50GB作为历史记录保留。 ---",
+    "missingFields": [
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-dalaoyun",
+    "rawNumber": 5,
+    "name": "大佬云",
+    "englishName": "Dalaoyun",
+    "slug": "dalaoyun",
+    "accentColor": "#4F46E5",
+    "commercialRank": 5,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "dly888"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "大佬云的资料定位为低预算年付方案，年付折合约5.6元/月、60GB/月，并记录 IEPL、VLESS、自研客户端及第三方订阅。适合与闪电鼠、云界线、榴莲云和环球梯按实际付款金额及兼容性比较；完整年付总价和性能资料待补。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-xingdaomeng",
+    "rawNumber": 6,
+    "name": "星岛梦",
+    "englishName": "Xingdaomeng",
+    "slug": "xingdaomeng",
+    "accentColor": "#2563EB",
+    "commercialRank": 6,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2020,
+    "foundedNote": "资料记载 2020 年运营",
+    "coupons": [
+      "nmw888"
+    ],
+    "protocols": [],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 9,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "星岛梦资料记载2020年运营，强调 IEPL、1倍流量及不限设备。贴心小包96元/年、60GB/月，折合8元/月；月付25元/150GB起，另有三档一次性流量及定制套餐。适合关注多设备、流量组合和长期使用成本的用户；实际服务可用性随节点变化。 ---",
+    "missingFields": [
+      "明确协议列表",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-sujie",
+    "rawNumber": 7,
+    "name": "速界",
+    "englishName": "SpeedWorld",
+    "slug": "sujie",
+    "accentColor": "#0284C7",
+    "commercialRank": 7,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "sss1111"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "速界资料记载25元/月、150GB，IEPL、VLESS及自研与第三方订阅双支持，并强调 AI 使用场景。适合以客户端及用途为条件进行比较；具体平台可用性因 IP、地区及规则而变化。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-yinxingren",
+    "rawNumber": 8,
+    "name": "隐形人",
+    "englishName": "InvisibleMan",
+    "slug": "yinxingren",
+    "accentColor": "#475569",
+    "commercialRank": 8,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "yxr888、moon80（"
+    ],
+    "protocols": [],
+    "routes": [
+      "IPLC",
+      "直连"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "not_supported",
+    "planCount": 9,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "隐形人以 IPLC 及专属客户端为资料定位，不提供第三方订阅。详细套餐表记录24元/月、144GB，年付109元、80GB/月，另有大流量及一次性套餐。适合偏好登录即用的用户；旧流量记录与优惠码存在差异，不能把品牌宣传的晚高峰表现视为实测。 ---",
+    "missingFields": [
+      "逐地区历史测速记录",
+      "明确协议列表",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-u1s1",
+    "rawNumber": 9,
+    "name": "U1S1",
+    "englishName": "U1S1",
+    "slug": "u1s1",
+    "accentColor": "#7C3AED",
+    "commercialRank": 9,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2025,
+    "foundedNote": "资料记载 2025 年运营",
+    "coupons": [
+      "akaka"
+    ],
+    "protocols": [],
+    "routes": [
+      "IPLC"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 5,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "U1S1资料记载2025年运营，以 IPLC 及大流量周期套餐为定位。年付96元/60GB每月，月付20元/120GB起，最高已记录1500GB/月。品牌宣称的2000Mbps及晚高峰表现不等于独立实测；旧文中的1000GB一次性套餐未在套餐表中出现，暂不作为在售套餐。",
+    "missingFields": [
+      "明确协议列表",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-weituyun",
+    "rawNumber": 10,
+    "name": "唯兔云",
+    "englishName": "V2Yun",
+    "slug": "weituyun",
+    "accentColor": "#DB2777",
+    "commercialRank": 10,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2023,
+    "foundedNote": "资料记载 2023 年运营",
+    "coupons": [
+      "weitu666"
+    ],
+    "protocols": [
+      "Trojan"
+    ],
+    "routes": [
+      "IPLC"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 10,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "唯兔云资料列有 IPLC、Trojan、1倍流量及多设备支持。年付限量款79.90元/45GB每月，普通版19.90元/月、150GB，另有节假日限时月付及三档一次性流量。适合比较不同预算和使用量，限量及节假日套餐不能默认长期在售。 ---",
+    "missingFields": [
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-xiaoming-cloud",
+    "rawNumber": 11,
+    "name": "小明 Cloud",
+    "englishName": "Xiaoming Cloud",
+    "slug": "xiaoming-cloud",
+    "accentColor": "#0891B2",
+    "commercialRank": 14,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "xm688"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [],
+    "clientsRecorded": [
+      "Clash",
+      "Shadowrocket"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 5,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "小明 Cloud 资料主打低价大流量及第三方订阅，月付5元/600GB起；365天600GB套餐20元、2000GB套餐40元，两者为全年总流量而非每月重置。适合进行预算、流量及 Clash 兼容性比较。最新版测速资料覆盖香港、台湾、新加坡、日本及美国，可结合套餐、线路与客户端资料进行带来源说明的比较；实际表现以网络环境及节点状态为准。",
+    "missingFields": [
+      "明确线路类型",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-ermaoyun",
+    "rawNumber": 12,
+    "name": "二猫云",
+    "englishName": "2MaoYun",
+    "slug": "ermaoyun",
+    "accentColor": "#65A30D",
+    "commercialRank": 13,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2023,
+    "foundedNote": "资料记载 2023 年运营",
+    "coupons": [
+      "ermao5555"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 6,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "二猫云资料强调 IEPL、VLESS、独家定制客户端及不限设备连接。年付小包89元/60GB每月，月付20元/130GB起，另有多档流量及99元100GB一次性套餐。适合多设备与不同付费方式的比较。 ---",
+    "missingFields": [
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-kuaili",
+    "rawNumber": 13,
+    "name": "快狸",
+    "englishName": "Kuaili",
+    "slug": "kuaili",
+    "accentColor": "#EA580C",
+    "commercialRank": 12,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [
+      "kl888"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [],
+    "clientsRecorded": [
+      "专属/自研客户端",
+      "Clash",
+      "Shadowrocket"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 6,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "快狸（KuaiLi）提供五档月付及一档年付套餐。月付15元/50GB起，22元档100GB，另有250GB、500GB与1TB档。年付120元、30GB流量，折合10元/月。支持自研客户端，Clash及Shadowrocket仅限一次性订阅，采用VLESS协议并覆盖多个地区。适合按预算、付款周期及客户端需求进行比较。",
+    "missingFields": [
+      "逐地区历史测速记录",
+      "明确线路类型",
+      "AI与流媒体支持明细",
+      "部分套餐流量重置周期未注明",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-wuyou",
+    "rawNumber": 14,
+    "name": "无忧链接",
+    "englishName": "WorryFree",
+    "slug": "wuyou",
+    "accentColor": "#16A34A",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2025,
+    "foundedNote": "资料记载 2025 年运营",
+    "coupons": [
+      "wuyou666"
+    ],
+    "protocols": [],
+    "routes": [
+      "直连"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 7,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "无忧链接的详细资料以专属客户端登录使用及轻量套餐为主。MINI链接79元/年、40GB/月，折合约6.58元/月；舒心链接19元/月、100GB，另有大流量及一次性套餐。适合轻度使用和备用需求。",
+    "missingFields": [
+      "明确协议列表",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-firefly",
+    "rawNumber": 15,
+    "name": "Firefly",
+    "englishName": "Firefly",
+    "slug": "firefly",
+    "accentColor": "#CA8A04",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [
+      "firefly"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IPLC"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 26,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "Firefly（萤火虫）以 IPLC、VLESS、专属客户端为详细资料定位。年付96元、60GB/月，折合8元/月；Lite月付25元/150GB，另有多档流量与一次性套餐。2026-08-09历史记录另列多个计费周期，均保留但不视为当前在售。推广入口保留两个版本。",
+    "missingFields": [
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-yuzhouyun",
+    "rawNumber": 16,
+    "name": "宇宙云",
+    "englishName": "Yuzhouyun",
+    "slug": "yuzhouyun",
+    "accentColor": "#6366F1",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "historical",
+    "dataStatus": "historical",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [
+      "YUZHOU553（"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "宇宙云为历史品牌档案。现存资料记载96元/年起、VLESS、60+节点及三网优化，但月流量、完整套餐及现行客户端政策未确认。可建立品牌档案，不将历史起价用于当前价格排行榜。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "明确线路类型",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-lingmao",
+    "rawNumber": 17,
+    "name": "灵猫网络",
+    "englishName": "CivetNet",
+    "slug": "lingmao",
+    "accentColor": "#9333EA",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2025,
+    "foundedNote": "资料记载 2025 年运营",
+    "coupons": [
+      "lmao888、lingmao（"
+    ],
+    "protocols": [],
+    "routes": [],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 6,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "灵猫网络以专属客户端、多设备及不同计费周期为资料定位。年付小包85元/45GB每月，详细表中月付Small为25元/150GB，另有300GB及季付、年付档。旧摘要19元/月作为历史记录保留。 ---",
+    "missingFields": [
+      "明确协议列表",
+      "明确线路类型",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-jilianyun",
+    "rawNumber": 18,
+    "name": "极连云",
+    "englishName": "Jilianyun",
+    "slug": "jilianyun",
+    "accentColor": "#0F766E",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "ji8888"
+    ],
+    "protocols": [],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "极连云资料记载18元/月、100GB，IEPL、自研客户端及第三方客户端支持。可与同为18元档的光年梯比较流量、设备适配和套餐条款；具体协议、测速及平台可用性尚待补充。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "明确协议列表",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-guangnianti",
+    "rawNumber": 19,
+    "name": "光年梯",
+    "englishName": "Lightyear",
+    "slug": "guangnianti",
+    "accentColor": "#0EA5E9",
+    "commercialRank": 11,
+    "isFeaturedCommercial": true,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2025,
+    "foundedNote": "资料记载 2025 年运营",
+    "coupons": [
+      "gnt6666"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "光年梯资料记载18元/月、110GB，IEPL、VLESS、自研客户端及第三方订阅支持。可与极连云按同价位流量及兼容性比较，AI和流媒体仅按资料描述，不推断实际测试结论。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-yifanyun",
+    "rawNumber": 20,
+    "name": "一翻云",
+    "englishName": "1Flyun",
+    "slug": "yifanyun",
+    "accentColor": "#E11D48",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2025,
+    "foundedNote": "资料记载 2025 年运营",
+    "coupons": [],
+    "protocols": [
+      "VLESS",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 8,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "一翻云资料列有 IEPL、Hysteria 2、VLESS-Reality、Shadowsocks 及多档流量套餐。年付98元/60GB每月，月付20元/150GB起，并有100GB、250GB、500GB一次性流量。适合关注协议与流量组合的用户。 ---",
+    "missingFields": [
+      "有效优惠码",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-sogoyun",
+    "rawNumber": 21,
+    "name": "SOGO云",
+    "englishName": "SOGOYun",
+    "slug": "sogoyun",
+    "accentColor": "#1D4ED8",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [
+      "SOGO10000、sss777（"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL",
+      "BGP"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 9,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "SOGO云资料定位为 IEPL、BGP 优化及专属客户端，正文注明不提供订阅链接。年付98元/60GB每月，月付25元/150GB起，另有多个不限时档。适合比较设备支持和套餐流量；覆盖范围按品牌资料引用。 ---",
+    "missingFields": [
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-kexinyun",
+    "rawNumber": 22,
+    "name": "可信云",
+    "englishName": "Kosing",
+    "slug": "kexinyun",
+    "accentColor": "#0369A1",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "kkk333"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "可信云资料记载25元/月、150GB，IEPL、VLESS及第三方客户端支持。现有文件明确缺少统一 AI 与流媒体实测数据，适合按已知规格与速界等同价位品牌比较。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-shanyue",
+    "rawNumber": 23,
+    "name": "闪跃",
+    "englishName": "FlashLeap",
+    "slug": "shanyue",
+    "accentColor": "#D97706",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [
+      "shanyue"
+    ],
+    "protocols": [],
+    "routes": [
+      "IPLC"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 5,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "闪跃资料以 IPLC 和专属客户端为定位。年付96元/60GB每月，月付24元/150GB起，另有300GB、600GB、1000GB套餐。可作为简化客户端操作及流量档位的比较对象；晚高峰宣传需独立测试支持。 ---",
+    "missingFields": [
+      "明确协议列表",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-quanqiuyun",
+    "rawNumber": 24,
+    "name": "全球云",
+    "englishName": "GlobalCloud",
+    "slug": "quanqiuyun",
+    "accentColor": "#059669",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [
+      "qq88、qqy7777（"
+    ],
+    "protocols": [
+      "Trojan",
+      "Shadowsocks"
+    ],
+    "routes": [
+      "IEPL",
+      "IPLC",
+      "BGP",
+      "中转"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 9,
+    "hasSpeedtestText": true,
+    "hasSpeedtestScreenshot": true,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "全球云资料列有 Trojan、Shadowsocks、IPLC/IEPL 中转及专属客户端。年付99元/59GB每月，月付20元/120GB起，另有不限时及定制套餐。适合比较多地区覆盖和计费方式。 ---",
+    "missingFields": [
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-shandianshu",
+    "rawNumber": 25,
+    "name": "闪电鼠",
+    "englishName": "FlashMouse",
+    "slug": "shandianshu",
+    "accentColor": "#B45309",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "sd88"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "闪电鼠资料记载年付折合约5.6元/月、60GB/月，IEPL、VLESS、自研客户端及第三方订阅支持。适合低预算方案比较。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-yunjiexian",
+    "rawNumber": 26,
+    "name": "云界线",
+    "englishName": "CloudBorder",
+    "slug": "yunjiexian",
+    "accentColor": "#334155",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "yjx888"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "云界线资料记载年付折合约5.6元/月、60GB/月，IEPL、VLESS、自研客户端及第三方订阅支持。适合预算档比较；两个推广代码均保留。URL是否带Hash按原始地址保存。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-liulianyun",
+    "rawNumber": 27,
+    "name": "榴莲云",
+    "englishName": "DurianCloud",
+    "slug": "liulianyun",
+    "accentColor": "#A16207",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "ll88"
+    ],
+    "protocols": [],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "榴莲云资料记载年付折合约5.6元/月、60GB/月及自研客户端、第三方订阅、IEPL，协议类型未统一提供。适合预算档比较；不要推断具体协议或客户端支持范围。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "明确协议列表",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-shenxing",
+    "rawNumber": 28,
+    "name": "神行加速",
+    "englishName": "Shenxing",
+    "slug": "shenxing",
+    "accentColor": "#4338CA",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "xs0077"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "神行加速资料记载年付折合约14元/月、120GB/月，以及 IEPL、VLESS、自研客户端及第三方订阅。适合关注中低预算和流量的用户，完整付款价格及优惠条件待补。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-huanqiuti",
+    "rawNumber": 29,
+    "name": "环球梯",
+    "englishName": "GlobalLadder",
+    "slug": "huanqiuti",
+    "accentColor": "#15803D",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2024,
+    "foundedNote": "资料记载 2024 年运营",
+    "coupons": [
+      "HQ66"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "环球梯资料记载年付折合约5.6元/月、60GB/月，IEPL、VLESS及自研与第三方订阅双支持。适合低预算档比较；链接原始格式不因缺少Hash而擅自更改。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-tiziyun",
+    "rawNumber": 30,
+    "name": "梯子云",
+    "englishName": "LadderCloud",
+    "slug": "tiziyun",
+    "accentColor": "#6D28D9",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "pending_verification",
+    "dataStatus": "user_supplied",
+    "foundedYear": 2025,
+    "foundedNote": "资料记载 2025 年运营",
+    "coupons": [
+      "tiziyun"
+    ],
+    "protocols": [
+      "VLESS"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [
+      "专属/自研客户端"
+    ],
+    "thirdPartySubSupport": "vendor_reported",
+    "planCount": 0,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "梯子云资料强调全平台自研客户端与通用订阅双支持，年付折合约7.4元/月、60GB/月，并记录 IEPL、VLESS、60+节点及带宽宣传。适合兼顾新手便利与第三方订阅的用户。",
+    "missingFields": [
+      "完整套餐表（仅记录入门参考价）",
+      "逐地区历史测速记录",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-lingdongyun",
+    "rawNumber": 31,
+    "name": "灵动云",
+    "englishName": "Lingdong",
+    "slug": "lingdongyun",
+    "accentColor": "#64748B",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "historical",
+    "dataStatus": "historical",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [],
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 29,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "灵动云为2026-08-09历史档案，资料记载2025年开业、IEPL及多周期大流量套餐，并保留一次性流量与定制档。2026年7月历史第三方测试摘要显示不同地区及平台表现存在差异。",
+    "missingFields": [
+      "逐地区历史测速记录",
+      "有效优惠码",
+      "部分套餐流量数值缺失",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-langwang",
+    "rawNumber": 32,
+    "name": "浪网",
+    "englishName": "WaveNet",
+    "slug": "langwang",
+    "accentColor": "#64748B",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "historical",
+    "dataStatus": "historical",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [],
+    "protocols": [],
+    "routes": [
+      "IEPL"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 29,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "浪网为2026-08-09历史档案，资料标注 IEPL，保留入门、进阶、高端、商业档及多种付费周期、一次性包和定制线路。入门档流量原文带遮挡标记，其余可见字段保留；未提供可比较的性能测试。",
+    "missingFields": [
+      "逐地区历史测速记录",
+      "明确协议列表",
+      "有效优惠码",
+      "AI与流媒体支持明细",
+      "部分套餐流量数值缺失",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  },
+  {
+    "id": "brand-edge-node",
+    "rawNumber": 33,
+    "name": "边缘节点",
+    "englishName": "EdgeNova",
+    "slug": "edge-node",
+    "accentColor": "#64748B",
+    "commercialRank": null,
+    "isFeaturedCommercial": false,
+    "isPrimaryPromote": false,
+    "operatingStatus": "historical",
+    "dataStatus": "historical",
+    "foundedYear": null,
+    "foundedNote": "待核实",
+    "coupons": [
+      "TH888（8 折）"
+    ],
+    "protocols": [],
+    "routes": [
+      "IPLC",
+      "直连"
+    ],
+    "clientsRecorded": [],
+    "thirdPartySubSupport": "unknown",
+    "planCount": 18,
+    "hasSpeedtestText": false,
+    "hasSpeedtestScreenshot": false,
+    "hasGuangsuyunUnlockImages": false,
+    "summary": "",
+    "missingFields": [
+      "逐地区历史测速记录",
+      "明确协议列表",
+      "AI与流媒体支持明细",
+      "官方退款与审计政策细则"
+    ],
+    "verifiedDate": "2026-12-07",
+    "source": "推广机场品牌清单.txt"
+  }
+]

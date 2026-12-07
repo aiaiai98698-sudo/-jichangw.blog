@@ -1,0 +1,146 @@
+{
+  "domain": "https://jichangw.blog",
+  "brandName": "机场王",
+  "englishName": "JichangW",
+  "slogan": "好机场，用数据说话。",
+  "subtitle": "专业机场推荐、深度品牌评测与网络服务消费指南。",
+  "language": "zh-CN",
+  "primaryCommercialBrand": "guangsuyun",
+  "contact": {
+    "telegramHandle": "@XXFF555333",
+    "telegramUrl": "https://t.me/XXFF555333",
+    "note": "本联系方式为机场王 JichangW 站点编辑部与商务沟通渠道，并非任何机场服务商官方客服。"
+  },
+  "indexable": false,
+  "seoVerification": {
+    "google": "",
+    "bing": "",
+    "baidu": "",
+    "shenma": ""
+  },
+  "commercialOrder": [
+    {
+      "rank": 1,
+      "slug": "guangsuyun",
+      "name": "光速云",
+      "tier": "第一商业主推"
+    },
+    {
+      "rank": 2,
+      "slug": "twilight",
+      "name": "暮光加速",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 3,
+      "slug": "flycat",
+      "name": "飞猫云",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 4,
+      "slug": "breezenet",
+      "name": "微风网络",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 5,
+      "slug": "dalaoyun",
+      "name": "大佬云",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 6,
+      "slug": "xingdaomeng",
+      "name": "星岛梦",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 7,
+      "slug": "sujie",
+      "name": "速界",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 8,
+      "slug": "yinxingren",
+      "name": "隐形人",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 9,
+      "slug": "u1s1",
+      "name": "U1S1",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 10,
+      "slug": "weituyun",
+      "name": "唯兔云",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 11,
+      "slug": "guangnianti",
+      "name": "光年梯",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 12,
+      "slug": "kuaili",
+      "name": "快狸",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 13,
+      "slug": "ermaoyun",
+      "name": "二猫云",
+      "tier": "重点商业推荐"
+    },
+    {
+      "rank": 14,
+      "slug": "xiaoming-cloud",
+      "name": "小明 Cloud",
+      "tier": "重点商业推荐"
+    }
+  ],
+  "guangsuyunFeaturedPlans": [
+    {
+      "id": "guangsuyun-plan-1",
+      "order": 1,
+      "category": "月付主力",
+      "name": "极速版",
+      "priceText": "¥25 / 月",
+      "trafficText": "168GB / 月",
+      "note": "全节点×1倍率，单节点最高2.5Gbps，支持半年9折/年付8折等长周期规则"
+    },
+    {
+      "id": "guangsuyun-plan-3",
+      "order": 2,
+      "category": "月付大流量",
+      "name": "量子版",
+      "priceText": "¥68 / 月",
+      "trafficText": "568GB / 月",
+      "note": "适合高频远程办公、多设备共用及流媒体日常使用"
+    },
+    {
+      "id": "guangsuyun-plan-6",
+      "order": 3,
+      "category": "年付轻量",
+      "name": "轻量版",
+      "priceText": "¥99 / 年（折合 ¥8.25 / 月）",
+      "trafficText": "69GB / 月",
+      "note": "需一次性年付实付 ¥99，资料记载不参与折扣"
+    },
+    {
+      "id": "guangsuyun-plan-7",
+      "order": 4,
+      "category": "一次性流量包",
+      "name": "致敬斯诺克147永久套餐",
+      "priceText": "¥147 / 次",
+      "trafficText": "247GB 总额",
+      "note": "一次性计费 247GB 总量（非每月 247GB），不打折；永久指不限周期清零，非永久服务保证"
+    }
+  ],
+  "lastUpdated": "2026-12-07"
+}

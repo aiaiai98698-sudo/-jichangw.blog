@@ -1,0 +1,69 @@
+﻿url,parent_pillar,name,priority,applicable_10k,baseline_or_surface_han,effective_han,remaining_han,status
+/recommend/value/,/recommend/,高性价比机场推荐,S,true,10013,10013,0,passed
+/recommend/stable/,/recommend/,稳定机场与风险控制,S,true,141,0,10000,pending_upgrade
+/recommend/clash/,/recommend/,Clash 兼容机场推荐,S,true,124,0,10000,pending_upgrade
+/recommend/beginner/,/recommend/,新手机场入门选择,A,true,137,0,10000,pending_upgrade
+/recommend/established/,/recommend/,老牌机场档案研究,A,true,133,0,10000,pending_upgrade
+/recommend/iepl/,/recommend/,IEPL / IPLC 专线机场,A,true,138,0,10000,pending_upgrade
+/recommend/high-speed/,/recommend/,高速节点与大带宽,B,true,146,0,10000,pending_upgrade
+/recommend/large-traffic/,/recommend/,大流量与重度视频,B,true,99,0,10000,pending_upgrade
+/recommend/multi-device/,/recommend/,多设备与软路由家庭,B,true,122,0,10000,pending_upgrade
+/recommend/backup/,/recommend/,备用机场与一次性包,B,true,119,0,10000,pending_upgrade
+/recommend/free-research/,/recommend/,免费与超低价机场研究,C,true,165,0,10000,pending_upgrade
+/recommend/vpn-vs-airport/,/recommend/,VPN 与机场怎么选,B,true,156,0,10000,pending_upgrade
+/ranking/monthly-price/,/ranking/,月付入门门槛客观榜,S,true,68,0,10000,pending_upgrade
+/ranking/annual-price/,/ranking/,年付实付门槛客观榜,S,true,75,0,10000,pending_upgrade
+/ranking/unit-cost/,/ranking/,每GB单位成本客观榜,A,true,70,0,10000,pending_upgrade
+/ranking/large-traffic/,/ranking/,大流量套餐客观榜,B,true,55,0,10000,pending_upgrade
+/ranking/one-time/,/ranking/,不限时一次性包客观榜,B,true,63,0,10000,pending_upgrade
+/ranking/client-compat/,/ranking/,客户端兼容性核实榜,A,true,60,0,10000,pending_upgrade
+/ranking/evidence-coverage/,/ranking/,数据与证据完整度榜,B,true,60,0,10000,pending_upgrade
+/pricing/monthly/,/pricing/,月付套餐专题,S,true,58,0,10000,pending_upgrade
+/pricing/annual/,/pricing/,年付套餐专题,S,true,48,0,10000,pending_upgrade
+/pricing/one-time/,/pricing/,不限时一次性流量包专题,A,true,53,0,10000,pending_upgrade
+/pricing/low-budget/,/pricing/,20-30元低预算专题,A,true,44,0,10000,pending_upgrade
+/pricing/large-traffic/,/pricing/,500GB+大流量套餐研究,B,true,35,0,10000,pending_upgrade
+/pricing/coupons/,/pricing/,优惠码与折扣排除台账,B,true,62,0,10000,pending_upgrade
+/scenarios/ai-office/,/scenarios/,AI办公网络选型专题,S,true,188,0,10000,pending_upgrade
+/scenarios/chatgpt/,/scenarios/,ChatGPT / OpenAI 节点适配,S,true,183,0,10000,pending_upgrade
+/scenarios/claude/,/scenarios/,Claude 与编程网络,A,true,185,0,10000,pending_upgrade
+/scenarios/gemini/,/scenarios/,Google Gemini 解锁分化研究,A,true,190,0,10000,pending_upgrade
+/scenarios/netflix/,/scenarios/,Netflix 与流媒体解锁,A,true,195,0,10000,pending_upgrade
+/scenarios/youtube/,/scenarios/,YouTube 4K 与送中排查,B,true,183,0,10000,pending_upgrade
+/scenarios/disney-plus/,/scenarios/,Disney+ 区域差异研究,C,true,197,0,10000,pending_upgrade
+/scenarios/tiktok/,/scenarios/,TikTok 跨区与直播边界,A,true,204,0,10000,pending_upgrade
+/scenarios/multi-device/,/scenarios/,跨设备与家庭软路由方案,B,true,169,0,10000,pending_upgrade
+/scenarios/vpn-accelerator/,/scenarios/,商业VPN与游戏加速器边界,C,true,205,0,10000,pending_upgrade
+/clients/windows/,/clients/,Windows 代理客户端指南,S,true,85,0,10000,pending_upgrade
+/clients/macos/,/clients/,macOS 苹果电脑客户端指南,A,true,71,0,10000,pending_upgrade
+/clients/android/,/clients/,Android 安卓客户端指南,A,true,87,0,10000,pending_upgrade
+/clients/ios/,/clients/,iPhone / iPad 客户端指南,S,true,90,0,10000,pending_upgrade
+/clients/linux/,/clients/,Linux 桌面与主机客户端指南,C,true,88,0,10000,pending_upgrade
+/clients/openwrt/,/clients/,OpenWrt 与软路由客户端指南,A,true,86,0,10000,pending_upgrade
+/pricing/all/,/pricing/,/pricing/all/,EXEMPT,false,-,-,0,exempt: 纯全库 225 条套餐交互检索表（Pure Data Table），按实际交互检索用途建设
+/pricing/guangsuyun/,/pricing/,/pricing/guangsuyun/,EXEMPT,false,-,-,0,exempt: 光速云品牌专属商业价格与套餐转化页（Conversion/Entity Page），非行业二级 Topic Hub
+/ranking/editorial/,/ranking/,/ranking/editorial/,EXEMPT,false,-,-,0,exempt: 14 家商业合作展示名单页（Editorial Showcase），按透明披露用途建设，严禁扩写冒充客观知识枢纽
+/clients/clash-verge-rev/,/clients/,/clients/clash-verge-rev/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Clash Verge Rev），按第 03/09.1 节实体资料定位建设
+/clients/v2rayn/,/clients/,/clients/v2rayn/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: v2rayN），按第 03/09.1 节实体资料定位建设
+/clients/v2rayng/,/clients/,/clients/v2rayng/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: v2rayNG），按第 03/09.1 节实体资料定位建设
+/clients/flclash/,/clients/,/clients/flclash/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: FlClash），按第 03/09.1 节实体资料定位建设
+/clients/clash-nyanpasu/,/clients/,/clients/clash-nyanpasu/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Clash Nyanpasu），按第 03/09.1 节实体资料定位建设
+/clients/clash-meta-for-android/,/clients/,/clients/clash-meta-for-android/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Clash Meta for Android），按第 03/09.1 节实体资料定位建设
+/clients/mihomo-party/,/clients/,/clients/mihomo-party/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Mihomo Party），按第 03/09.1 节实体资料定位建设
+/clients/clash-mi/,/clients/,/clients/clash-mi/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Clash Mi），按第 03/09.1 节实体资料定位建设
+/clients/shadowrocket/,/clients/,/clients/shadowrocket/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Shadowrocket），按第 03/09.1 节实体资料定位建设
+/clients/stash/,/clients/,/clients/stash/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Stash），按第 03/09.1 节实体资料定位建设
+/clients/quantumult-x/,/clients/,/clients/quantumult-x/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Quantumult X），按第 03/09.1 节实体资料定位建设
+/clients/surge/,/clients/,/clients/surge/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Surge 5 / Surge Mac），按第 03/09.1 节实体资料定位建设
+/clients/sing-box/,/clients/,/clients/sing-box/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: sing-box (SFA / SFI / SFM / Desktop)），按第 03/09.1 节实体资料定位建设
+/clients/hiddify/,/clients/,/clients/hiddify/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Hiddify），按第 03/09.1 节实体资料定位建设
+/clients/karing/,/clients/,/clients/karing/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Karing），按第 03/09.1 节实体资料定位建设
+/clients/nekobox/,/clients/,/clients/nekobox/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: NekoBox for Android），按第 03/09.1 节实体资料定位建设
+/clients/streisand/,/clients/,/clients/streisand/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Streisand），按第 03/09.1 节实体资料定位建设
+/clients/potatso/,/clients/,/clients/potatso/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Potatso），按第 03/09.1 节实体资料定位建设
+/clients/oneclick/,/clients/,/clients/oneclick/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: OneClick），按第 03/09.1 节实体资料定位建设
+/clients/v2raya/,/clients/,/clients/v2raya/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: v2rayA），按第 03/09.1 节实体资料定位建设
+/clients/openclash/,/clients/,/clients/openclash/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: OpenClash），按第 03/09.1 节实体资料定位建设
+/clients/passwall2/,/clients/,/clients/passwall2/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: PassWall2），按第 03/09.1 节实体资料定位建设
+/clients/nikki/,/clients/,/clients/nikki/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: Nikki），按第 03/09.1 节实体资料定位建设
+/clients/homeproxy/,/clients/,/clients/homeproxy/,EXEMPT,false,-,-,0,exempt: 单款客户端软件实体百科页（Entity Page: HomeProxy），按第 03/09.1 节实体资料定位建设

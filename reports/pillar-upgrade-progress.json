@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-07T13:47:30+08:00",
+  "auditScript": "node scripts/audit-pillar-content.mjs",
+  "countReportPath": "reports/pillar-content-count.json",
+  "pillars": [
+    { "url": "/recommend/", "name": "机场推荐", "priority": "S", "applicable": true, "targetMinHan": 10000, "baselineHan": 1380, "rawHan": 10657, "effectiveHan": 10657, "duplicateBlockCount": 0, "remainingHan": 0, "status": "已验收", "nextAction": "已完成万字门槛与内容深度验收" },
+    { "url": "/pricing/", "name": "价格研究", "priority": "S", "applicable": true, "targetMinHan": 10000, "baselineHan": 664, "rawHan": 10092, "effectiveHan": 10092, "duplicateBlockCount": 0, "remainingHan": 0, "status": "已验收", "nextAction": "已完成万字门槛与内容深度验收" },
+    { "url": "/ranking/", "name": "机场排行榜", "priority": "S", "applicable": true, "targetMinHan": 10000, "baselineHan": 890, "rawHan": 10045, "effectiveHan": 10045, "duplicateBlockCount": 0, "remainingHan": 0, "status": "已验收", "nextAction": "已完成万字门槛与内容深度验收" },
+    { "url": "/reviews/", "name": "深度评测总览", "priority": "A", "applicable": true, "targetMinHan": 10000, "baselineHan": 887, "rawHan": 10020, "effectiveHan": 10020, "duplicateBlockCount": 0, "remainingHan": 0, "status": "已验收", "nextAction": "已完成万字门槛与内容深度验收" },
+    { "url": "/scenarios/", "name": "场景指南", "priority": "A", "applicable": true, "targetMinHan": 10000, "baselineHan": 303, "rawHan": 10041, "effectiveHan": 10041, "duplicateBlockCount": 0, "remainingHan": 0, "status": "已验收", "nextAction": "已完成万字门槛与内容深度验收" },
+    { "url": "/clients/", "name": "客户端百科总库", "priority": "A", "applicable": true, "targetMinHan": 10000, "baselineHan": 312, "rawHan": 10129, "effectiveHan": 10129, "duplicateBlockCount": 0, "remainingHan": 0, "status": "已验收", "nextAction": "已完成万字门槛与内容深度验收" },
+    { "url": "/academy/", "name": "网络学院总门户", "priority": "B", "applicable": true, "targetMinHan": 10000, "baselineHan": 546, "rawHan": 10013, "effectiveHan": 10013, "duplicateBlockCount": 0, "remainingHan": 0, "status": "已验收", "nextAction": "已完成万字门槛与内容深度验收" }
+  ]
+}

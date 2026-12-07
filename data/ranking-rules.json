@@ -1,0 +1,53 @@
+{
+  "separationPolicy": "商业编辑推荐顺序与客观参数排行榜、性能证据比较严格分离。任何情况下不得将商业展示顺序描述为客观测速或性价比第一。",
+  "boards": [
+    {
+      "id": "editorial",
+      "title": "商业编辑推荐榜（含推广关系）",
+      "type": "commercial",
+      "rule": "严格按照站点固定 14 家商业展示顺序展示，显著标注推广关系披露。"
+    },
+    {
+      "id": "monthly-price",
+      "title": "月付入门门槛客观榜",
+      "type": "objective",
+      "rule": "仅纳入非 historical 且提供明确月付套餐价格的品牌，按最低月付实付金额升序排列。"
+    },
+    {
+      "id": "annual-price",
+      "title": "年付实付门槛客观榜",
+      "type": "objective",
+      "rule": "仅纳入非 historical 且提供明确年付实付金额的品牌，同时展示年付总价与折合月价，禁止将未确认总价的估算数据混入。"
+    },
+    {
+      "id": "unit-cost",
+      "title": "每 GB 单位流量成本客观榜",
+      "type": "objective",
+      "rule": "严格区分“月重置周期流量”与“一次性流量包”，分别计算每 GB 成本，不混合排名。"
+    },
+    {
+      "id": "large-traffic",
+      "title": "大流量月付套餐榜",
+      "type": "objective",
+      "rule": "筛选月重置流量 >= 500GB 且非 historical 的在售记录套餐。"
+    },
+    {
+      "id": "one-time",
+      "title": "一次性/不限时流量包客观榜",
+      "type": "objective",
+      "rule": "仅纳入明确标注一次性付费与总流量额度的套餐，提示“不限时”非永久运营保证。"
+    },
+    {
+      "id": "client-compat",
+      "title": "客户端兼容性核实榜",
+      "type": "objective",
+      "rule": "区分“明确支持第三方订阅”、“仅专属客户端”与“政策待核实”，未确认者不进入已确认兼容列表。"
+    },
+    {
+      "id": "evidence-coverage",
+      "title": "数据与证据完整度榜",
+      "type": "objective",
+      "rule": "按品牌是否具备完整套餐表、2026-08-11 原始测速 PNG、专项解锁图、协议及线路字段统计覆盖度，不代表网络速度排名。"
+    }
+  ]
+}

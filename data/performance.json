@@ -1,0 +1,1025 @@
+[
+  {
+    "id": "guangsuyun-text-2026-10-19",
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 22.0,
+        "downloadMbps": 529.0,
+        "rawLatency": "22ms",
+        "rawDownload": "529Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 114.0,
+        "rawLatency": "41ms",
+        "rawDownload": "114Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 387.0,
+        "rawLatency": "46ms",
+        "rawDownload": "387Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 135.0,
+        "rawLatency": "57ms",
+        "rawDownload": "135Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143.0,
+        "downloadMbps": 18.0,
+        "rawLatency": "143ms",
+        "rawDownload": "18Mbps"
+      }
+    ]
+  },
+  {
+    "id": "twilight-text-2026-10-19",
+    "brandSlug": "twilight",
+    "brandName": "暮光加速",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 26.0,
+        "downloadMbps": 509.0,
+        "rawLatency": "26ms",
+        "rawDownload": "509Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 107.0,
+        "rawLatency": "40ms",
+        "rawDownload": "107Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43.0,
+        "downloadMbps": 419.0,
+        "rawLatency": "43ms",
+        "rawDownload": "419Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 150.0,
+        "rawLatency": "53ms",
+        "rawDownload": "150Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 160.0,
+        "downloadMbps": 19.0,
+        "rawLatency": "160ms",
+        "rawDownload": "19Mbps"
+      }
+    ]
+  },
+  {
+    "id": "flycat-text-2026-10-19",
+    "brandSlug": "flycat",
+    "brandName": "飞猫云",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 21.0,
+        "downloadMbps": 526.0,
+        "rawLatency": "21ms",
+        "rawDownload": "526Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 116.0,
+        "rawLatency": "41ms",
+        "rawDownload": "116Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45.0,
+        "downloadMbps": 413.0,
+        "rawLatency": "45ms",
+        "rawDownload": "413Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54.0,
+        "downloadMbps": 138.0,
+        "rawLatency": "54ms",
+        "rawDownload": "138Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 178.0,
+        "downloadMbps": 14.0,
+        "rawLatency": "178ms",
+        "rawDownload": "14Mbps"
+      }
+    ]
+  },
+  {
+    "id": "breezenet-text-2026-10-19",
+    "brandSlug": "breezenet",
+    "brandName": "微风网络",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 25.0,
+        "downloadMbps": 546.0,
+        "rawLatency": "25ms",
+        "rawDownload": "546Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 115.0,
+        "rawLatency": "40ms",
+        "rawDownload": "115Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43.0,
+        "downloadMbps": 384.0,
+        "rawLatency": "43ms",
+        "rawDownload": "384Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54.0,
+        "downloadMbps": 131.0,
+        "rawLatency": "54ms",
+        "rawDownload": "131Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 167.0,
+        "downloadMbps": 17.0,
+        "rawLatency": "167ms",
+        "rawDownload": "17Mbps"
+      }
+    ]
+  },
+  {
+    "id": "xingdaomeng-text-2026-10-19",
+    "brandSlug": "xingdaomeng",
+    "brandName": "星岛梦",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 27.0,
+        "downloadMbps": 504.0,
+        "rawLatency": "27ms",
+        "rawDownload": "504Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 103.0,
+        "rawLatency": "41ms",
+        "rawDownload": "103Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44.0,
+        "downloadMbps": 411.0,
+        "rawLatency": "44ms",
+        "rawDownload": "411Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 136.0,
+        "rawLatency": "57ms",
+        "rawDownload": "136Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 177.0,
+        "downloadMbps": 18.0,
+        "rawLatency": "177ms",
+        "rawDownload": "18Mbps"
+      }
+    ]
+  },
+  {
+    "id": "u1s1-text-2026-10-19",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 24.0,
+        "downloadMbps": 538.0,
+        "rawLatency": "24ms",
+        "rawDownload": "538Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39.0,
+        "downloadMbps": 107.0,
+        "rawLatency": "39ms",
+        "rawDownload": "107Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 414.0,
+        "rawLatency": "46ms",
+        "rawDownload": "414Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 133.0,
+        "rawLatency": "57ms",
+        "rawDownload": "133Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134.0,
+        "downloadMbps": 20.0,
+        "rawLatency": "134ms",
+        "rawDownload": "20Mbps"
+      }
+    ]
+  },
+  {
+    "id": "weituyun-text-2026-10-19",
+    "brandSlug": "weituyun",
+    "brandName": "唯兔云",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 27.0,
+        "downloadMbps": 500.0,
+        "rawLatency": "27ms",
+        "rawDownload": "500Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37.0,
+        "downloadMbps": 100.0,
+        "rawLatency": "37ms",
+        "rawDownload": "100Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44.0,
+        "downloadMbps": 414.0,
+        "rawLatency": "44ms",
+        "rawDownload": "414Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 56.0,
+        "downloadMbps": 147.0,
+        "rawLatency": "56ms",
+        "rawDownload": "147Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 179.0,
+        "downloadMbps": 17.0,
+        "rawLatency": "179ms",
+        "rawDownload": "17Mbps"
+      }
+    ]
+  },
+  {
+    "id": "xiaoming-cloud-text-2026-10-19",
+    "brandSlug": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 25.0,
+        "downloadMbps": 429.0,
+        "rawLatency": "25ms",
+        "rawDownload": "429Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 31.0,
+        "downloadMbps": 104.0,
+        "rawLatency": "31ms",
+        "rawDownload": "104Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 36.0,
+        "downloadMbps": 287.0,
+        "rawLatency": "36ms",
+        "rawDownload": "287Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 67.0,
+        "downloadMbps": 105.0,
+        "rawLatency": "67ms",
+        "rawDownload": "105Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 123.0,
+        "downloadMbps": 12.0,
+        "rawLatency": "123ms",
+        "rawDownload": "12Mbps"
+      }
+    ]
+  },
+  {
+    "id": "ermaoyun-text-2026-10-19",
+    "brandSlug": "ermaoyun",
+    "brandName": "二猫云",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 22.0,
+        "downloadMbps": 481.0,
+        "rawLatency": "22ms",
+        "rawDownload": "481Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 118.0,
+        "rawLatency": "41ms",
+        "rawDownload": "118Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 407.0,
+        "rawLatency": "46ms",
+        "rawDownload": "407Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 143.0,
+        "rawLatency": "53ms",
+        "rawDownload": "143Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134.0,
+        "downloadMbps": 17.0,
+        "rawLatency": "134ms",
+        "rawDownload": "17Mbps"
+      }
+    ]
+  },
+  {
+    "id": "wuyou-text-2026-10-19",
+    "brandSlug": "wuyou",
+    "brandName": "无忧链接",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 23.0,
+        "downloadMbps": 531.0,
+        "rawLatency": "23ms",
+        "rawDownload": "531Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41.0,
+        "downloadMbps": 107.0,
+        "rawLatency": "41ms",
+        "rawDownload": "107Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42.0,
+        "downloadMbps": 418.0,
+        "rawLatency": "42ms",
+        "rawDownload": "418Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55.0,
+        "downloadMbps": 147.0,
+        "rawLatency": "55ms",
+        "rawDownload": "147Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 145.0,
+        "downloadMbps": 17.0,
+        "rawLatency": "145ms",
+        "rawDownload": "17Mbps"
+      }
+    ]
+  },
+  {
+    "id": "firefly-text-2026-10-19",
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 27.0,
+        "downloadMbps": 547.0,
+        "rawLatency": "27ms",
+        "rawDownload": "547Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39.0,
+        "downloadMbps": 135.0,
+        "rawLatency": "39ms",
+        "rawDownload": "135Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42.0,
+        "downloadMbps": 445.0,
+        "rawLatency": "42ms",
+        "rawDownload": "445Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 147.0,
+        "rawLatency": "57ms",
+        "rawDownload": "147Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143.0,
+        "downloadMbps": 30.0,
+        "rawLatency": "143ms",
+        "rawDownload": "30Mbps"
+      }
+    ]
+  },
+  {
+    "id": "lingmao-text-2026-10-19",
+    "brandSlug": "lingmao",
+    "brandName": "灵猫网络",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 22.0,
+        "downloadMbps": 492.0,
+        "rawLatency": "22ms",
+        "rawDownload": "492Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 109.0,
+        "rawLatency": "40ms",
+        "rawDownload": "109Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46.0,
+        "downloadMbps": 409.0,
+        "rawLatency": "46ms",
+        "rawDownload": "409Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 147.0,
+        "rawLatency": "57ms",
+        "rawDownload": "147Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 164.0,
+        "downloadMbps": 19.0,
+        "rawLatency": "164ms",
+        "rawDownload": "19Mbps"
+      }
+    ]
+  },
+  {
+    "id": "yifanyun-text-2026-10-19",
+    "brandSlug": "yifanyun",
+    "brandName": "一翻云",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 23.0,
+        "downloadMbps": 477.0,
+        "rawLatency": "23ms",
+        "rawDownload": "477Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40.0,
+        "downloadMbps": 117.0,
+        "rawLatency": "40ms",
+        "rawDownload": "117Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42.0,
+        "downloadMbps": 390.0,
+        "rawLatency": "42ms",
+        "rawDownload": "390Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 136.0,
+        "rawLatency": "53ms",
+        "rawDownload": "136Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 180.0,
+        "downloadMbps": 20.0,
+        "rawLatency": "180ms",
+        "rawDownload": "20Mbps"
+      }
+    ]
+  },
+  {
+    "id": "sogoyun-text-2026-10-19",
+    "brandSlug": "sogoyun",
+    "brandName": "SOGO云",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 26.0,
+        "downloadMbps": 488.0,
+        "rawLatency": "26ms",
+        "rawDownload": "488Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39.0,
+        "downloadMbps": 118.0,
+        "rawLatency": "39ms",
+        "rawDownload": "118Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43.0,
+        "downloadMbps": 401.0,
+        "rawLatency": "43ms",
+        "rawDownload": "401Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57.0,
+        "downloadMbps": 137.0,
+        "rawLatency": "57ms",
+        "rawDownload": "137Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 140.0,
+        "downloadMbps": 17.0,
+        "rawLatency": "140ms",
+        "rawDownload": "17Mbps"
+      }
+    ]
+  },
+  {
+    "id": "shanyue-text-2026-10-19",
+    "brandSlug": "shanyue",
+    "brandName": "闪跃",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 23.0,
+        "downloadMbps": 548.0,
+        "rawLatency": "23ms",
+        "rawDownload": "548Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 38.0,
+        "downloadMbps": 110.0,
+        "rawLatency": "38ms",
+        "rawDownload": "110Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44.0,
+        "downloadMbps": 383.0,
+        "rawLatency": "44ms",
+        "rawDownload": "383Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53.0,
+        "downloadMbps": 144.0,
+        "rawLatency": "53ms",
+        "rawDownload": "144Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143.0,
+        "downloadMbps": 18.0,
+        "rawLatency": "143ms",
+        "rawDownload": "18Mbps"
+      }
+    ]
+  },
+  {
+    "id": "quanqiuyun-text-2026-10-19",
+    "brandSlug": "quanqiuyun",
+    "brandName": "全球云",
+    "recordType": "historical_text_summary",
+    "date": "2026-10-19",
+    "condition": "非晚高峰（原文标注）",
+    "dataStatus": "user_supplied",
+    "source": "推广机场品牌清单.txt",
+    "limitation": "仅为用户提供的历史文字摘要，未提供原始测试截图及完整测试工具/节点参数，不作跨品牌客观排名依据。",
+    "regions": [
+      {
+        "region": "香港",
+        "latencyMs": 25.0,
+        "downloadMbps": 489.0,
+        "rawLatency": "25ms",
+        "rawDownload": "489Mbps"
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37.0,
+        "downloadMbps": 117.0,
+        "rawLatency": "37ms",
+        "rawDownload": "117Mbps"
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45.0,
+        "downloadMbps": 430.0,
+        "rawLatency": "45ms",
+        "rawDownload": "430Mbps"
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55.0,
+        "downloadMbps": 133.0,
+        "rawLatency": "55ms",
+        "rawDownload": "133Mbps"
+      },
+      {
+        "region": "美国",
+        "latencyMs": 138.0,
+        "downloadMbps": 18.0,
+        "rawLatency": "138ms",
+        "rawDownload": "18Mbps"
+      }
+    ]
+  },
+  {
+    "id": "sogoyun-screenshot-2026-08-11",
+    "brandSlug": "sogoyun",
+    "brandName": "SOGO云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T18:57:59+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/sogoyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/SOGO云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "u1s1-screenshot-2026-08-11",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T22:33:29+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/u1s1-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/U1S1-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "yifanyun-screenshot-2026-08-11",
+    "brandSlug": "yifanyun",
+    "brandName": "一翻云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T00:21:30+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/yifanyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/一翻云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "ermaoyun-screenshot-2026-08-11",
+    "brandSlug": "ermaoyun",
+    "brandName": "二猫云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T10:45:27+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/ermaoyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/二猫云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "guangnianti-screenshot-2026-08-11",
+    "brandSlug": "guangnianti",
+    "brandName": "光年梯",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T14:38:04+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/guangnianti-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/光年梯-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "guangsuyun-screenshot-2026-08-11",
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T14:32:56+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/guangsuyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/光速云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "quanqiuyun-screenshot-2026-08-11",
+    "brandSlug": "quanqiuyun",
+    "brandName": "全球云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T15:50:43+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/quanqiuyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/全球云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "kexinyun-screenshot-2026-08-11",
+    "brandSlug": "kexinyun",
+    "brandName": "可信云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T15:32:35+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/kexinyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/可信云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "weituyun-screenshot-2026-08-11",
+    "brandSlug": "weituyun",
+    "brandName": "唯兔云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T13:55:08+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/weituyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/唯兔云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "yuzhouyun-screenshot-2026-08-11",
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T21:04:24+08:00",
+    "protocolDisplayed": "VLESS",
+    "toolFamily": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+    "publicUrl": "/evidence/speedtests/yuzhouyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/宇宙云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "breezenet-screenshot-2026-08-11",
+    "brandSlug": "breezenet",
+    "brandName": "微风网络",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T00:00:00+08:00",
+    "protocolDisplayed": "Shadowsocks（截图内展示，待manifest复核）",
+    "toolFamily": "MAI-TEST-BOT（截图内展示）",
+    "publicUrl": "/evidence/speedtests/breezenet-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/微风-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "kuaili-screenshot-2026-08-11",
+    "brandSlug": "kuaili",
+    "brandName": "快狸",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T19:52:22+08:00",
+    "protocolDisplayed": "VLESS",
+    "toolFamily": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+    "publicUrl": "/evidence/speedtests/kuaili-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/快狸-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "xingdaomeng-screenshot-2026-08-11",
+    "brandSlug": "xingdaomeng",
+    "brandName": "星岛梦",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T01:48:13+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/xingdaomeng-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/星岛梦-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "jilianyun-screenshot-2026-08-11",
+    "brandSlug": "jilianyun",
+    "brandName": "极连云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T22:46:50+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/jilianyun-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/极连云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "lingmao-screenshot-2026-08-11",
+    "brandSlug": "lingmao",
+    "brandName": "灵猫网络",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T18:45:40+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/lingmao-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/灵猫网络-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "sujie-screenshot-2026-08-11",
+    "brandSlug": "sujie",
+    "brandName": "速界",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T15:39:36+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/sujie-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/速界-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  },
+  {
+    "id": "flycat-screenshot-2026-08-11",
+    "brandSlug": "flycat",
+    "brandName": "飞猫云",
+    "recordType": "speedtest_screenshot",
+    "date": "2026-08-11",
+    "testedAt": "2026-08-11T08:52:30+08:00",
+    "protocolDisplayed": "Shadowsocks",
+    "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+    "publicUrl": "/evidence/speedtests/flycat-2026-08-11.png",
+    "dataStatus": "measured",
+    "reviewStatus": "review-required",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2/飞猫云-节点测速实测.png",
+    "limitation": "单日单批次截图快照，不同品牌测试时间与工具版本不完全一致，包含 0B/高延迟节点，不能单独用于跨品牌客观排名或证明AI/流媒体解锁。"
+  }
+]

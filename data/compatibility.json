@@ -1,0 +1,446 @@
+[
+  {
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端",
+      "Clash",
+      "Shadowrocket"
+    ],
+    "clashVergeRev": "verified_compatible",
+    "shadowrocket": "verified_compatible",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "twilight",
+    "brandName": "暮光加速",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "flycat",
+    "brandName": "飞猫云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "pending",
+    "recordedClients": [
+      "专属/自研客户端",
+      "Clash"
+    ],
+    "clashVergeRev": "verified_compatible",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "第三方订阅政策未明确，禁止推定兼容。"
+  },
+  {
+    "brandSlug": "breezenet",
+    "brandName": "微风网络",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "dalaoyun",
+    "brandName": "大佬云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "xingdaomeng",
+    "brandName": "星岛梦",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "sujie",
+    "brandName": "速界",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "yinxingren",
+    "brandName": "隐形人",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "not_supported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "not_supported",
+    "shadowrocket": "not_supported",
+    "v2rayN": "not_supported",
+    "singBoxClients": "not_supported",
+    "note": "不提供第三方订阅，需使用品牌专属客户端。"
+  },
+  {
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "weituyun",
+    "brandName": "唯兔云",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "Clash",
+      "Shadowrocket"
+    ],
+    "clashVergeRev": "verified_compatible",
+    "shadowrocket": "verified_compatible",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "ermaoyun",
+    "brandName": "二猫云",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "kuaili",
+    "brandName": "快狸",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端",
+      "Clash",
+      "Shadowrocket"
+    ],
+    "clashVergeRev": "verified_compatible",
+    "shadowrocket": "verified_compatible",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "wuyou",
+    "brandName": "无忧链接",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "lingmao",
+    "brandName": "灵猫网络",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "jilianyun",
+    "brandName": "极连云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "guangnianti",
+    "brandName": "光年梯",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "yifanyun",
+    "brandName": "一翻云",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "sogoyun",
+    "brandName": "SOGO云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "kexinyun",
+    "brandName": "可信云",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "shanyue",
+    "brandName": "闪跃",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "quanqiuyun",
+    "brandName": "全球云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "shandianshu",
+    "brandName": "闪电鼠",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "yunjiexian",
+    "brandName": "云界线",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "liulianyun",
+    "brandName": "榴莲云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "shenxing",
+    "brandName": "神行加速",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "huanqiuti",
+    "brandName": "环球梯",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "tiziyun",
+    "brandName": "梯子云",
+    "hasProprietaryClient": true,
+    "thirdPartySubscriptionPolicy": "vendor_reported",
+    "recordedClients": [
+      "专属/自研客户端"
+    ],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "verified_compatible",
+    "singBoxClients": "verified_compatible",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "lingdongyun",
+    "brandName": "灵动云",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "langwang",
+    "brandName": "浪网",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  },
+  {
+    "brandSlug": "edge-node",
+    "brandName": "边缘节点",
+    "hasProprietaryClient": false,
+    "thirdPartySubscriptionPolicy": "unknown",
+    "recordedClients": [],
+    "clashVergeRev": "pending",
+    "shadowrocket": "pending",
+    "v2rayN": "pending",
+    "singBoxClients": "pending",
+    "note": "资料记载支持第三方客户端或订阅导入，实际可用性以当前账户后台为准。"
+  }
+]

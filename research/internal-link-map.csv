@@ -1,0 +1,13 @@
+﻿from_url,to_url,anchor_theme,link_role
+/,/recommend/,2026机场推荐与消费决策总指南,首页->一级大词支柱
+/,/reviews/guangsuyun/,光速云旗舰深度评测报告,首页->第一主推深评
+/recommend/,/ranking/,查看客观参数排行榜与评测口径,推荐->客观榜单
+/ranking/,/methodology/,机场王数据与排序方法说明,排行榜->方法论
+/reviews/guangsuyun/,/pricing/guangsuyun/,光速云7档套餐完整成本分析,评测->价格研究
+/pricing/,/tools/,使用同预算对比与每GB成本计算器,价格->消费工具
+/reviews/guangsuyun/,/clients/clash-verge-rev/,Clash Verge Rev 客户端配置与兼容核实,品牌评测->客户端百科
+/clients/clash-verge-rev/,/academy/protocols-guide/,Mihomo内核与VLESS/SS协议支持解析,客户端->协议知识
+/academy/troubleshooting-timeout/,/tools/#fault,运行交互式网络故障诊断向导,故障文章->诊断工具
+/intel/,/pricing/monthly/,选择低试错成本的月付方案控制风险,风险情报->消费替代
+/compare/guangsuyun-vs-twilight/,/reviews/twilight/,阅读暮光加速完整品牌评测,横向对比->独立评测
+/lab/,/methodology/,了解测速截图与文字测速的数据边界,实验室->方法论

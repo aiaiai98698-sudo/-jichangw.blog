@@ -1,0 +1,49 @@
+# 机场王 JichangW Apache .htaccess 静态部署规则
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 强制 HTTPS 与非 www 主域名规范化
+    RewriteCond %{HTTPS} !=on [OR]
+    RewriteCond %{HTTP_HOST} ^www\.jichangw\.blog$ [NC]
+    RewriteRule ^ https://jichangw.blog%{REQUEST_URI} [R=301,L]
+
+    # 禁止访问任何潜在隐藏或工程残留文件
+    RewriteRule ^(\.|data/|research/|engineering/|scripts/) - [F,L]
+
+    # 目录型规范 URL：非文件且非目录请求若存在同名目录则补齐尾斜杠
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.html -f
+    RewriteRule ^(.+)$ /$1.html [L]
+</IfModule>
+
+# MIME 类型补全（确保 Pagefind wasm / pf / svg / xml 正确传输）
+<IfModule mod_mime.c>
+    AddType application/wasm .wasm
+    AddType application/javascript .js .mjs
+    AddType application/xml .xml
+    AddType image/svg+xml .svg
+    AddType application/octet-stream .pf_meta .pf_fragment .pf_index
+</IfModule>
+
+# 启用 Gzip / Deflate 压缩
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json application/xml image/svg+xml application/wasm
+</IfModule>
+
+# 缓存策略：HTML 与索引短缓存，带 Hash 静态资产与图片长缓存
+<IfModule mod_headers.c>
+    <FilesMatch "\.(html|xml|txt)$">
+        Header set Cache-Control "public, max-age=300, must-revalidate"
+    </FilesMatch>
+    <FilesMatch "\.(css|js|svg|png|jpg|webp|woff2|wasm)$">
+        Header set Cache-Control "public, max-age=2592000"
+    </FilesMatch>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

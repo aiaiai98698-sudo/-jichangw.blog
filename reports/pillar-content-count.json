@@ -1,0 +1,772 @@
+{
+  "generatedAt": "2026-12-07T12:41:48.039Z",
+  "method": "node-html-parser DOM extraction on [data-pillar-body], excluding headings/tables/code/cards/hidden/duplicate blocks, counting Unicode Script=Han",
+  "summary": {
+    "totalPillars": 7,
+    "passedCount": 7,
+    "failedCount": 0
+  },
+  "pillars": [
+    {
+      "url": "/recommend/",
+      "name": "机场推荐",
+      "priority": "S",
+      "targetMinHan": 10000,
+      "recommendedRange": "12000-18000",
+      "artifactPath": "docs/.vitepress/dist/recommend/index.html",
+      "containerFound": true,
+      "containerAmbiguous": false,
+      "rawHan": 10657,
+      "effectiveHan": 10657,
+      "duplicateBlockCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "status": "passed",
+      "h2Sections": [
+        {
+          "title": "导语与核心答案",
+          "rawHan": 527,
+          "effectiveHan": 527
+        },
+        {
+          "title": "一、机场王推荐标准与四维选型决策模型 ​",
+          "rawHan": 923,
+          "effectiveHan": 923
+        },
+        {
+          "title": "二、商业展示序列与客观计算榜单为何必须严格隔离 ​",
+          "rawHan": 667,
+          "effectiveHan": 667
+        },
+        {
+          "title": "三、三网运营商（电信、联通、移动）接入差异与地域实测规律 ​",
+          "rawHan": 712,
+          "effectiveHan": 712
+        },
+        {
+          "title": "四、付费周期决策：月付试错、年付折合陷阱与一次性流量包盈亏模型 ​",
+          "rawHan": 917,
+          "effectiveHan": 917
+        },
+        {
+          "title": "五、客户端生态取舍：自研专属端 vs 第三方通用订阅全解 ​",
+          "rawHan": 705,
+          "effectiveHan": 705
+        },
+        {
+          "title": "六、不同预算与流量需求下的实战选型组合 ​",
+          "rawHan": 1263,
+          "effectiveHan": 1263
+        },
+        {
+          "title": "七、商业重点候选品牌档案条件化解读 ​",
+          "rawHan": 1099,
+          "effectiveHan": 1099
+        },
+        {
+          "title": "八、专线架构、协议与流量倍率：别被技术黑话收割溢价 ​",
+          "rawHan": 795,
+          "effectiveHan": 795
+        },
+        {
+          "title": "九、人工智能办公与海外流媒体场景的现实条件边界 ​",
+          "rawHan": 640,
+          "effectiveHan": 640
+        },
+        {
+          "title": "十、避免踩坑的五类典型消费误区汇总 ​",
+          "rawHan": 823,
+          "effectiveHan": 823
+        },
+        {
+          "title": "十一、新手下单前六步核验流程与高频问答 ​",
+          "rawHan": 759,
+          "effectiveHan": 759
+        },
+        {
+          "title": "十二、跨境电商、远程研发与软路由多设备家庭选型专项补充 ​",
+          "rawHan": 827,
+          "effectiveHan": 827
+        }
+      ]
+    },
+    {
+      "url": "/pricing/",
+      "name": "价格研究",
+      "priority": "S",
+      "targetMinHan": 10000,
+      "recommendedRange": "12000-16000",
+      "artifactPath": "docs/.vitepress/dist/pricing/index.html",
+      "containerFound": true,
+      "containerAmbiguous": false,
+      "rawHan": 10092,
+      "effectiveHan": 10092,
+      "duplicateBlockCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "status": "passed",
+      "h2Sections": [
+        {
+          "title": "导语与核心答案",
+          "rawHan": 490,
+          "effectiveHan": 490
+        },
+        {
+          "title": "一、二百二十五条原始套餐记录的数据结构与分布真相 ​",
+          "rawHan": 467,
+          "effectiveHan": 467
+        },
+        {
+          "title": "二、实际付款金额与“折合月价”的本质区别 ​",
+          "rawHan": 607,
+          "effectiveHan": 607
+        },
+        {
+          "title": "三、三种核心流量计费数学模型与口径陷阱 ​",
+          "rawHan": 756,
+          "effectiveHan": 756
+        },
+        {
+          "title": "四、每吉字节单位成本与边际递减规律实算分析 ​",
+          "rawHan": 728,
+          "effectiveHan": 728
+        },
+        {
+          "title": "五、月付、年付轻量版与一次性包的盈亏平衡测算 ​",
+          "rawHan": 580,
+          "effectiveHan": 580
+        },
+        {
+          "title": "六、优惠码机制、长周期阶梯折扣与排除条款审计 ​",
+          "rawHan": 484,
+          "effectiveHan": 484
+        },
+        {
+          "title": "七、多品牌同预算区间横向算账（二十至三十元及百元年付） ​",
+          "rawHan": 727,
+          "effectiveHan": 727
+        },
+        {
+          "title": "八、历史价格冲突案例与不完整价格表的审计规则 ​",
+          "rawHan": 615,
+          "effectiveHan": 615
+        },
+        {
+          "title": "九、高倍率扣费、隐性流量损耗与真实有效单价修正 ​",
+          "rawHan": 451,
+          "effectiveHan": 451
+        },
+        {
+          "title": "十、预付资金安全边界：续费同价核实、退款条款与跑路止损 ​",
+          "rawHan": 581,
+          "effectiveHan": 581
+        },
+        {
+          "title": "十一、价格与预算研究高频问答（FAQ 正文精要） ​",
+          "rawHan": 586,
+          "effectiveHan": 586
+        },
+        {
+          "title": "十二、大流量月付档（500GB–3000GB）与独享定制套餐（600–680元）定价机理 ​",
+          "rawHan": 900,
+          "effectiveHan": 900
+        },
+        {
+          "title": "十三、多周期梯度（季付、半年付、两年付、三年付）的真实折算率审计 ​",
+          "rawHan": 714,
+          "effectiveHan": 714
+        },
+        {
+          "title": "十四、支付通道、汇率波动与结算总价实操核查注意事项 ​",
+          "rawHan": 644,
+          "effectiveHan": 644
+        },
+        {
+          "title": "十五、套餐升级折算、流量重置包陷阱与跨品牌组合省钱实操 ​",
+          "rawHan": 762,
+          "effectiveHan": 762
+        }
+      ]
+    },
+    {
+      "url": "/ranking/",
+      "name": "机场排行榜",
+      "priority": "S",
+      "targetMinHan": 10000,
+      "recommendedRange": "12000-16000",
+      "artifactPath": "docs/.vitepress/dist/ranking/index.html",
+      "containerFound": true,
+      "containerAmbiguous": false,
+      "rawHan": 10045,
+      "effectiveHan": 10045,
+      "duplicateBlockCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "status": "passed",
+      "h2Sections": [
+        {
+          "title": "导语与核心答案",
+          "rawHan": 365,
+          "effectiveHan": 365
+        },
+        {
+          "title": "一、为什么单一“综合评分排行榜”必然对消费者产生误导 ​",
+          "rawHan": 454,
+          "effectiveHan": 454
+        },
+        {
+          "title": "二、A 类商业编辑推荐榜：透明披露规则与职责边界 ​",
+          "rawHan": 424,
+          "effectiveHan": 424
+        },
+        {
+          "title": "三、B 类客观参数榜之一：月付入门门槛榜的过滤逻辑与算法 ​",
+          "rawHan": 525,
+          "effectiveHan": 525
+        },
+        {
+          "title": "四、B 类客观参数榜之二：年付实付门槛榜的严苛准入红线 ​",
+          "rawHan": 506,
+          "effectiveHan": 506
+        },
+        {
+          "title": "五、B 类客观参数榜之三：单位流量成本榜为何必须拆分成两张独立子榜 ​",
+          "rawHan": 513,
+          "effectiveHan": 513
+        },
+        {
+          "title": "六、大流量榜、一次性包榜与客户端兼容榜的差异化筛选维度 ​",
+          "rawHan": 538,
+          "effectiveHan": 538
+        },
+        {
+          "title": "七、C 类证据与透明度榜：数据完整度如何反映品牌信息诚意 ​",
+          "rawHan": 483,
+          "effectiveHan": 483
+        },
+        {
+          "title": "八、为何本阶段拒绝发布“十六家机场速度第 一至第十六名排行榜” ​",
+          "rawHan": 591,
+          "effectiveHan": 591
+        },
+        {
+          "title": "九、原始异常值处理规范：绝不美化删改 0B 与高延迟节点 ​",
+          "rawHan": 390,
+          "effectiveHan": 390
+        },
+        {
+          "title": "十、如何结合多张客观榜与交互工具完成个人决策 ​",
+          "rawHan": 362,
+          "effectiveHan": 362
+        },
+        {
+          "title": "十一、排行榜常见误读拆解与高频自然语言问答 ​",
+          "rawHan": 502,
+          "effectiveHan": 502
+        },
+        {
+          "title": "十二、各大客观子榜真实计算结果特征与品牌梯队分布 ​",
+          "rawHan": 806,
+          "effectiveHan": 806
+        },
+        {
+          "title": "十三、商业排名冒充客观排名是如何误导消费决策的 ​",
+          "rawHan": 574,
+          "effectiveHan": 574
+        },
+        {
+          "title": "十四、建立可复现多品牌速度排行榜需要满足哪些工程条件 ​",
+          "rawHan": 565,
+          "effectiveHan": 565
+        },
+        {
+          "title": "十五、榜单动态更新、历史档案除名与新增准入机制 ​",
+          "rawHan": 446,
+          "effectiveHan": 446
+        },
+        {
+          "title": "十六、四类典型消费画像对应的看榜实操路线 ​",
+          "rawHan": 528,
+          "effectiveHan": 528
+        },
+        {
+          "title": "十七、榜单同分或相近名次出现时的四步二次裁决法 ​",
+          "rawHan": 649,
+          "effectiveHan": 649
+        },
+        {
+          "title": "十八、排行榜数据口径溯源与全站自动化校验机制 ​",
+          "rawHan": 389,
+          "effectiveHan": 389
+        },
+        {
+          "title": "十九、榜单阅读后的三项下单前最终确认 ​",
+          "rawHan": 435,
+          "effectiveHan": 435
+        }
+      ]
+    },
+    {
+      "url": "/reviews/",
+      "name": "深度评测总览",
+      "priority": "A",
+      "targetMinHan": 10000,
+      "recommendedRange": "11000-15000",
+      "artifactPath": "docs/.vitepress/dist/reviews/index.html",
+      "containerFound": true,
+      "containerAmbiguous": false,
+      "rawHan": 10020,
+      "effectiveHan": 10020,
+      "duplicateBlockCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "status": "passed",
+      "h2Sections": [
+        {
+          "title": "导语与核心答案",
+          "rawHan": 458,
+          "effectiveHan": 458
+        },
+        {
+          "title": "一、鉴别商业软文与可信深度评测的六大硬核试金石 ​",
+          "rawHan": 712,
+          "effectiveHan": 712
+        },
+        {
+          "title": "二、机场王九大独立评测维度体系拆解 ​",
+          "rawHan": 797,
+          "effectiveHan": 797
+        },
+        {
+          "title": "三、两批核心实测图像档案的科学读法（2026-08-11 与 2026-08-19） ​",
+          "rawHan": 673,
+          "effectiveHan": 673
+        },
+        {
+          "title": "四、文字测速记录与“缺失数据”在评测中的降级处理原则 ​",
+          "rawHan": 447,
+          "effectiveHan": 447
+        },
+        {
+          "title": "五、商业十四强前六位重点品牌的差异化研究视角汇总 ​",
+          "rawHan": 688,
+          "effectiveHan": 688
+        },
+        {
+          "title": "六、商业十四强后八位品牌的特色维度与数据纠偏要点 ​",
+          "rawHan": 641,
+          "effectiveHan": 641
+        },
+        {
+          "title": "七、非商业补充研究库（第 15–30 位）的独立评估价值 ​",
+          "rawHan": 462,
+          "effectiveHan": 462
+        },
+        {
+          "title": "八、同规格集群现象与“缺失完整套餐表”品牌审慎评估法 ​",
+          "rawHan": 498,
+          "effectiveHan": 498
+        },
+        {
+          "title": "九、四家历史档案品牌为何不删除、而保留评测警示？ ​",
+          "rawHan": 366,
+          "effectiveHan": 366
+        },
+        {
+          "title": "十、评测长文（/reviews/）与结构化档案（/brands/）如何搭配阅读 ​",
+          "rawHan": 386,
+          "effectiveHan": 386
+        },
+        {
+          "title": "十一、读者用三十分钟自主复测并验证评测结论的四步实操 ​",
+          "rawHan": 500,
+          "effectiveHan": 500
+        },
+        {
+          "title": "十二、评测独立性与信息增量：为何同一份原始档案不能写出相同的评测？ ​",
+          "rawHan": 490,
+          "effectiveHan": 490
+        },
+        {
+          "title": "十三、读懂评测里的“待核实”与“待编辑复核”究竟意味着什么 ​",
+          "rawHan": 425,
+          "effectiveHan": 425
+        },
+        {
+          "title": "十四、看懂测速图里的协议标识、NAT 类型与节点命名潜台词 ​",
+          "rawHan": 584,
+          "effectiveHan": 584
+        },
+        {
+          "title": "十五、评测中心持续更新、读者纠错与常见问题汇总 ​",
+          "rawHan": 551,
+          "effectiveHan": 551
+        },
+        {
+          "title": "十六、不同省市运营商环境如何修正你看到的单篇评测结论 ​",
+          "rawHan": 395,
+          "effectiveHan": 395
+        },
+        {
+          "title": "十七、如何从评测文章无缝衔接横向对比与交互式算账工具 ​",
+          "rawHan": 366,
+          "effectiveHan": 366
+        },
+        {
+          "title": "十八、评测更新频率、版本回溯与长期追踪观测标准 ​",
+          "rawHan": 581,
+          "effectiveHan": 581
+        }
+      ]
+    },
+    {
+      "url": "/scenarios/",
+      "name": "场景指南",
+      "priority": "A",
+      "targetMinHan": 10000,
+      "recommendedRange": "11000-15000",
+      "artifactPath": "docs/.vitepress/dist/scenarios/index.html",
+      "containerFound": true,
+      "containerAmbiguous": false,
+      "rawHan": 10041,
+      "effectiveHan": 10041,
+      "duplicateBlockCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "status": "passed",
+      "h2Sections": [
+        {
+          "title": "导语与核心答案",
+          "rawHan": 192,
+          "effectiveHan": 192
+        },
+        {
+          "title": "一、为什么不能用“速度有多快”一把尺子衡量所有使用场景？ ​",
+          "rawHan": 417,
+          "effectiveHan": 417
+        },
+        {
+          "title": "二、使用场景与底层网络指标映射总纲 ​",
+          "rawHan": 468,
+          "effectiveHan": 468
+        },
+        {
+          "title": "三、AI 办公网络专题：为何人工智能平台比普通网页更挑剔？ ​",
+          "rawHan": 525,
+          "effectiveHan": 525
+        },
+        {
+          "title": "四、ChatGPT / OpenAI 节点适配实证：香港“仅 App”现象与地域分流 ​",
+          "rawHan": 448,
+          "effectiveHan": 448
+        },
+        {
+          "title": "五、Claude 与海外 AI 编程辅助工具对网络纯净度的严苛要求 ​",
+          "rawHan": 449,
+          "effectiveHan": 449
+        },
+        {
+          "title": "六、Google Gemini 实测地域分化揭秘：为何日美港台也会集体失败？ ​",
+          "rawHan": 456,
+          "effectiveHan": 456
+        },
+        {
+          "title": "七、Netflix、Disney+ 与流媒体版权隔离的现实真相 ​",
+          "rawHan": 524,
+          "effectiveHan": 524
+        },
+        {
+          "title": "八、YouTube 4K 流畅度指标与“送中（CN）”现象排查指南 ​",
+          "rawHan": 568,
+          "effectiveHan": 568
+        },
+        {
+          "title": "九、TikTok 跨区运营与直播环境为什么不能仅靠普通机场解决 ​",
+          "rawHan": 464,
+          "effectiveHan": 464
+        },
+        {
+          "title": "十、跨设备日常办公与家庭多设备软路由全屋覆盖方案 ​",
+          "rawHan": 516,
+          "effectiveHan": 516
+        },
+        {
+          "title": "十一、传统商业 VPN、网络游戏加速器与代理机场的边界区分 ​",
+          "rawHan": 638,
+          "effectiveHan": 638
+        },
+        {
+          "title": "十二、多场景共存时的 Clash / sing-box 策略组实战设计思路 ​",
+          "rawHan": 449,
+          "effectiveHan": 449
+        },
+        {
+          "title": "十三、按场景估算每月流量需求，避免多花冤枉钱 ​",
+          "rawHan": 625,
+          "effectiveHan": 625
+        },
+        {
+          "title": "十四、场景选型常见误区与高频问答（FAQ 正文精要） ​",
+          "rawHan": 578,
+          "effectiveHan": 578
+        },
+        {
+          "title": "十五、手机蜂窝移动网络（4G/5G）与受限校园/企业内网场景 ​",
+          "rawHan": 561,
+          "effectiveHan": 561
+        },
+        {
+          "title": "十六、海外学术科研、文献检索与开源代码研发工作流场景 ​",
+          "rawHan": 438,
+          "effectiveHan": 438
+        },
+        {
+          "title": "十七、海外应用商店、数字发行平台与大型模型权重下载管理 ​",
+          "rawHan": 465,
+          "effectiveHan": 465
+        },
+        {
+          "title": "十八、使用场景迁移后的策略组保养与定期复核习惯 ​",
+          "rawHan": 403,
+          "effectiveHan": 403
+        },
+        {
+          "title": "十九、实时语音会议、即时通讯与 UDP 穿透场景的特殊要求 ​",
+          "rawHan": 857,
+          "effectiveHan": 857
+        }
+      ]
+    },
+    {
+      "url": "/clients/",
+      "name": "客户端百科总库",
+      "priority": "A",
+      "targetMinHan": 10000,
+      "recommendedRange": "11000-15000",
+      "artifactPath": "docs/.vitepress/dist/clients/index.html",
+      "containerFound": true,
+      "containerAmbiguous": false,
+      "rawHan": 10129,
+      "effectiveHan": 10129,
+      "duplicateBlockCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "status": "passed",
+      "h2Sections": [
+        {
+          "title": "导语与核心答案",
+          "rawHan": 416,
+          "effectiveHan": 416
+        },
+        {
+          "title": "一、自研专属客户端 vs 第三方通用客户端的长期权衡 ​",
+          "rawHan": 538,
+          "effectiveHan": 538
+        },
+        {
+          "title": "二、代理客户端底层三大现代内核演进（Mihomo / Xray / sing-box） ​",
+          "rawHan": 493,
+          "effectiveHan": 493
+        },
+        {
+          "title": "三、订阅与配置文件格式兼容性全解析（YAML / JSON / Base64 / Conf） ​",
+          "rawHan": 386,
+          "effectiveHan": 386
+        },
+        {
+          "title": "四、Windows 电脑客户端选型矩阵（八款核心软件深度比对） ​",
+          "rawHan": 443,
+          "effectiveHan": 443
+        },
+        {
+          "title": "五、macOS 苹果电脑客户端指南：严防芯片架构装错 ​",
+          "rawHan": 310,
+          "effectiveHan": 310
+        },
+        {
+          "title": "六、Android 安卓端八款软件对比与 NekoBox 第三方安全警报 ​",
+          "rawHan": 428,
+          "effectiveHan": 428
+        },
+        {
+          "title": "七、iPhone 与 iPad 客户端全解：付费商店生态与 Apple ID 安全底线 ​",
+          "rawHan": 580,
+          "effectiveHan": 580
+        },
+        {
+          "title": "八、Linux 桌面端（DEB / RPM / AppImage）与无桌面服务器方案 ​",
+          "rawHan": 346,
+          "effectiveHan": 346
+        },
+        {
+          "title": "九、OpenWrt 与软路由客户端门槛：固件版本、架构与 Nikki 24.10+ 铁律 ​",
+          "rawHan": 390,
+          "effectiveHan": 390
+        },
+        {
+          "title": "十、桌面端“系统代理”与“TUN 虚拟网卡”两种接管模式的本质差异 ​",
+          "rawHan": 404,
+          "effectiveHan": 404
+        },
+        {
+          "title": "十一、从客户端选型联动机场订阅：防止协议与入口双重失效 ​",
+          "rawHan": 482,
+          "effectiveHan": 482
+        },
+        {
+          "title": "十二、客户端官方下载渠道校验与安全防木马铁律 ​",
+          "rawHan": 594,
+          "effectiveHan": 594
+        },
+        {
+          "title": "十三、软件故障与订阅导入异常的通用客户端自检顺序 ​",
+          "rawHan": 545,
+          "effectiveHan": 545
+        },
+        {
+          "title": "十四、客户端选型高频问答与六大平台极速对照表索引 ​",
+          "rawHan": 377,
+          "effectiveHan": 377
+        },
+        {
+          "title": "十五、规则覆写（Override / Script）与策略组精细化配置思路 ​",
+          "rawHan": 428,
+          "effectiveHan": 428
+        },
+        {
+          "title": "十六、Clash for Windows 停更后如何平滑迁移到现代客户端？ ​",
+          "rawHan": 371,
+          "effectiveHan": 371
+        },
+        {
+          "title": "十七、多平台配置同步与局域网共享代理（Allow LAN）实操场景 ​",
+          "rawHan": 475,
+          "effectiveHan": 475
+        },
+        {
+          "title": "十八、二十四款客户端维护状态、收费属性与适用人群全景总结 ​",
+          "rawHan": 515,
+          "effectiveHan": 515
+        },
+        {
+          "title": "十九、客户端后台续航、内存开销与长连接保活实战调优 ​",
+          "rawHan": 526,
+          "effectiveHan": 526
+        },
+        {
+          "title": "二十、客户端权限边界与零信任安全自查（什么权限绝不该给） ​",
+          "rawHan": 393,
+          "effectiveHan": 393
+        },
+        {
+          "title": "二十一、订阅链接泄露防护与客户端配置日常备份恢复规范 ​",
+          "rawHan": 689,
+          "effectiveHan": 689
+        }
+      ]
+    },
+    {
+      "url": "/academy/",
+      "name": "网络学院总门户",
+      "priority": "B",
+      "targetMinHan": 10000,
+      "recommendedRange": "11000-15000",
+      "artifactPath": "docs/.vitepress/dist/academy/index.html",
+      "containerFound": true,
+      "containerAmbiguous": false,
+      "rawHan": 10013,
+      "effectiveHan": 10013,
+      "duplicateBlockCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "status": "passed",
+      "h2Sections": [
+        {
+          "title": "导语与核心答案",
+          "rawHan": 219,
+          "effectiveHan": 219
+        },
+        {
+          "title": "一、从零到进阶的四阶段学习路线图 ​",
+          "rawHan": 635,
+          "effectiveHan": 635
+        },
+        {
+          "title": "二、一次跨境代理请求的完整六跳物理路径剖析 ​",
+          "rawHan": 931,
+          "effectiveHan": 931
+        },
+        {
+          "title": "三、线路架构硬核比较：IEPL、IPLC、BGP 中转与纯直连 ​",
+          "rawHan": 796,
+          "effectiveHan": 796
+        },
+        {
+          "title": "四、主流传输协议演进全景（VLESS / SS / Trojan / VMess / Hysteria 2 / AnyTLS） ​",
+          "rawHan": 771,
+          "effectiveHan": 771
+        },
+        {
+          "title": "五、流量倍率、月重置与一次性总包的底层账务逻辑 ​",
+          "rawHan": 578,
+          "effectiveHan": 578
+        },
+        {
+          "title": "六、看懂网络可观测指标：TLS RTT、HTTPS 延迟、Mbps 与 MB/s ​",
+          "rawHan": 575,
+          "effectiveHan": 575
+        },
+        {
+          "title": "七、系统代理与 TUN 虚拟网卡、Fake-IP 与 Redir-Host 解析全解 ​",
+          "rawHan": 609,
+          "effectiveHan": 609
+        },
+        {
+          "title": "八、分流规则体系、GeoIP / GeoSite 数据库与多订阅故障转移 ​",
+          "rawHan": 497,
+          "effectiveHan": 497
+        },
+        {
+          "title": "九、系统化故障诊断方法论（现象 → 定位 → 验证 → 恢复） ​",
+          "rawHan": 680,
+          "effectiveHan": 680
+        },
+        {
+          "title": "十、网络消费安全底线与学院全站二十篇核心课程导航索引 ​",
+          "rawHan": 427,
+          "effectiveHan": 427
+        },
+        {
+          "title": "十一、TCP 拥塞控制（BBR）与 QUIC/UDP 在高延迟跨境链路的表现差异 ​",
+          "rawHan": 518,
+          "effectiveHan": 518
+        },
+        {
+          "title": "十二、原生 IP、广播 IP 与商宽 IP 在自治系统（ASN）层面的技术区分 ​",
+          "rawHan": 572,
+          "effectiveHan": 572
+        },
+        {
+          "title": "十三、路由器透明代理底层机制：REDIRECT、TPROXY 与 TUN 对比 ​",
+          "rawHan": 541,
+          "effectiveHan": 541
+        },
+        {
+          "title": "十四、代理服务隐私边界与端到端 TLS 加密的真实防护范围 ​",
+          "rawHan": 551,
+          "effectiveHan": 551
+        },
+        {
+          "title": "十五、IPv6 双栈分流常见故障：为什么开了代理有时反而加载缓慢或地址泄漏？ ​",
+          "rawHan": 428,
+          "effectiveHan": 428
+        },
+        {
+          "title": "十六、单线程与多线程测速工具原理对比：为什么测得越高不一定体感越快？ ​",
+          "rawHan": 685,
+          "effectiveHan": 685
+        }
+      ]
+    }
+  ]
+}

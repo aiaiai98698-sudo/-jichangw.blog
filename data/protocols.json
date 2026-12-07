@@ -1,0 +1,45 @@
+[
+  {
+    "id": "vless",
+    "name": "VLESS",
+    "family": "Xray / sing-box / Mihomo",
+    "summary": "轻量级无状态传输协议，通常搭配 TLS/XTLS Reality 使用，降低重复加密开销。",
+    "clientSupport": "Clash Verge Rev, v2rayN, v2rayNG, Shadowrocket, sing-box, Hiddify, Karing, OpenClash"
+  },
+  {
+    "id": "shadowsocks",
+    "name": "Shadowsocks (SS)",
+    "family": "AEAD / 2022",
+    "summary": "经典轻量代理协议，在专线（IEPL/IPLC）隧道内常配合稳定传输参数使用。",
+    "clientSupport": "几乎全平台客户端通用"
+  },
+  {
+    "id": "trojan",
+    "name": "Trojan",
+    "family": "TLS 伪装协议",
+    "summary": "将代理流量伪装为标准 HTTPS/TLS 握手特征，兼容性高。",
+    "clientSupport": "Clash系, Xray系, Shadowrocket, Stash, sing-box"
+  },
+  {
+    "id": "vmess",
+    "name": "VMess",
+    "family": "V2Ray 经典协议",
+    "familyName": "V2Ray",
+    "summary": "具备内建认证与加密的经典传输协议，依赖系统时间准确性（误差需控制在90秒内）。",
+    "clientSupport": "v2rayN, v2rayNG, Clash系, Shadowrocket, sing-box"
+  },
+  {
+    "id": "hysteria2",
+    "name": "Hysteria 2",
+    "family": "QUIC / UDP 拥塞控制",
+    "summary": "基于 QUIC 与暴力发包拥塞控制算法，适合高丢包或高延迟公网环境提速。",
+    "clientSupport": "Mihomo内核, sing-box, Shadowrocket, Stash, Hiddify, Karing"
+  },
+  {
+    "id": "anytls",
+    "name": "AnyTLS",
+    "family": "TLS 填充传输",
+    "summary": "在光速云 2026-08-19 实测截图中出现的线路协议（电信节点），用于缓解特征识别。",
+    "clientSupport": "sing-box 新版本及兼容内核"
+  }
+]
